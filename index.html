@@ -16,15 +16,15 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:image" content="https://mbrp95.github.io/assets/turni-live.webp">
-  <meta name="theme-color" content="#F7F7F4">
+  <meta name="theme-color" content="#173B63">
   <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
   <meta property="og:image:alt" content="Maria Beatriz Ragucci Polato — Technical sales portfolio">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <script defer src="/js/lang.js"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261215b">
+  <script defer src="/js/lang.js?v=20261215b"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -47,18 +47,20 @@
 
   <main id="content">
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <p class="kicker">Maria Beatriz Ragucci Polato</p>
-        <h1>Turning real-world needs into practical solutions.</h1>
-        <p class="lede">I combine commercial experience, engineering studies and AI-assisted development to transform operational problems into useful digital tools.</p>
-        <div class="tags">
-          <span class="tag">Technical Sales</span>
-          <span class="tag">Digital Solutions</span>
-          <span class="tag">Process Analysis</span>
-        </div>
-        <div class="actions">
-          <a class="button" href="#work">Explore projects</a>
-          <a class="button ghost" href="/en/cv/">Download CV</a>
+        <h1>Turning real‑world needs into practical solutions.</h1>
+        <div class="hero-side">
+          <p class="lede">I combine commercial experience, engineering studies and AI-assisted development to transform operational problems into useful digital tools.</p>
+          <div class="tags">
+            <span class="tag">Technical Sales</span>
+            <span class="tag">Digital Solutions</span>
+            <span class="tag">Process Analysis</span>
+          </div>
+          <div class="actions">
+            <a class="button" href="#work">Explore projects</a>
+            <a class="button ghost" href="/en/cv/">Download CV</a>
+          </div>
         </div>
         <div class="facts">
           <div><strong>Since 2017</strong><span>Professional experience in telecommunications retail.</span></div>
@@ -75,29 +77,37 @@
           <p>Four projects a hiring manager should open first. Screenshots use public pages or synthetic demonstration data.</p>
         </div>
         <div class="work-grid">
-      <a class="work-item" href="/en/pianificatore-turni/">
+      <a class="work-item featured" href="/en/pianificatore-turni/">
         <figure><img src="/assets/turni-live.webp" alt="Public login page of Pianificatore Turni, navy and yellow, with username and password fields." width="800" height="500" fetchpriority="high"></figure>
-        <div class="work-meta"><span>01</span><span>Workforce Planning</span></div>
-        <h3>Pianificatore Turni</h3>
-        <p>Shift scheduling, Annual Leave and PTO balance management.</p>
+        <div class="work-copy">
+          <div class="work-meta"><span>01</span><span>Workforce Planning</span></div>
+          <h3>Pianificatore Turni</h3>
+          <p>Shift scheduling, Annual Leave and PTO balance management.</p>
+        </div>
       </a>
       <a class="work-item" href="/en/device-proposer/">
         <figure><img src="/assets/listino-quiz.webp" alt="Device Proposer guided budget question. Demonstration prices." width="800" height="500" loading="lazy"></figure>
-        <div class="work-meta"><span>02</span><span>Sales Enablement</span></div>
-        <h3>Device Proposer</h3>
-        <p>Guided smartphone recommendations based on customer needs and store-enabled offers.</p>
+        <div class="work-copy">
+          <div class="work-meta"><span>02</span><span>Sales Enablement</span></div>
+          <h3>Device Proposer</h3>
+          <p>Guided smartphone recommendations based on customer needs and store-enabled offers.</p>
+        </div>
       </a>
       <a class="work-item" href="/en/preventivatore-energia/">
         <figure><img src="/assets/preventivatore-live.webp" alt="Preventivatore Energia public entry with Cliente and Shop Assistant." width="800" height="500" loading="lazy"></figure>
-        <div class="work-meta"><span>03</span><span>Commercial Tools</span></div>
-        <h3>Preventivatore Energia</h3>
-        <p>Electricity and gas quotation workflow with PDF generation.</p>
+        <div class="work-copy">
+          <div class="work-meta"><span>03</span><span>Commercial Tools</span></div>
+          <h3>Preventivatore Energia</h3>
+          <p>Electricity and gas quotation workflow with PDF generation.</p>
+        </div>
       </a>
       <a class="work-item" href="/en/smart-key-holder/">
         <figure><img src="/assets/keyholder-wiring.webp" alt="Key holder drawer open, showing four microswitches and wiring." width="800" height="500" loading="lazy"></figure>
-        <div class="work-meta"><span>04</span><span>IoT &amp; Automation</span></div>
-        <h3>Smart Key Holder</h3>
-        <p>A physical key holder integrated with a smart relay and Home Assistant.</p>
+        <div class="work-copy">
+          <div class="work-meta"><span>04</span><span>IoT &amp; Automation</span></div>
+          <h3>Smart Key Holder</h3>
+          <p>A physical key holder integrated with a smart relay and Home Assistant.</p>
+        </div>
       </a>
         </div>
       </div>
@@ -105,8 +115,10 @@
 
     <section id="about">
       <div class="wrap">
-        <div class="prose">
+        <div class="section-head">
           <h2>Professional background</h2>
+        </div>
+        <div class="prose">
           <p>I have worked as a Shop Assistant / Store Specialist at Fastweb + Vodafone since 2017. The work is consultative selling, customer relationship management and technical support on telecom products and services.</p>
           <p>Day to day I use Salesforce SFDC for the customer and commercial process. I produce Excel reporting across four stores, including KPI monitoring, sales reports and pivot tables.</p>
           <p>I study Computer Engineering at Politecnico di Milano. I use that combination to see where an operational process breaks, define what a tool must do, and coordinate the build with AI-assisted development. I check the result against the business rule.</p>
@@ -168,7 +180,7 @@
   <footer>
     <div class="wrap">
       <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
-      <p>MBRP</p>
+      <p class="mark">MBRP</p>
     </div>
   </footer>
 </body>
