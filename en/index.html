@@ -23,14 +23,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=inspo5">
-  <script defer src="/js/lang.js?v=inspo5"></script>
+  <link rel="stylesheet" href="/styles.css?v=inspo6">
+  <script defer src="/js/lang.js?v=inspo6"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/">MBRP.</a>
+      <a class="brand" href="/">
+        <img class="brand-photo" src="/assets/portrait.webp" alt="Portrait of Maria Beatriz Ragucci Polato." width="40" height="40">
+        <span class="brand-name">Maria Beatriz<br>Ragucci Polato</span>
+      </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="/#work">Work</a>
@@ -58,19 +61,19 @@
         <div class="hero-mosaic" aria-label="Selected project images">
           
           <a class="hero-tile hero-tile-1" href="/en/pianificatore-turni/" style="--i:0">
-            <img src="/assets/turni-schedule.png" alt="Demo Store shift grid with fictional names, rest days and working hours." width="800" height="560">
+            <img src="/assets/turni-live.webp" alt="Public login. No live roster is shown." width="800" height="560">
             <span>Pianificatore Turni</span>
           </a>
           <a class="hero-tile hero-tile-2" href="/en/device-proposer/" style="--i:1">
-            <img src="/assets/listino-quiz.webp" alt="Device Proposer guided budget question. Demonstration prices." width="800" height="560" loading="lazy">
+            <img src="/assets/listino-live.webp" alt="Device Proposer public landing page." width="800" height="560" loading="lazy">
             <span>Device Proposer</span>
           </a>
-          <a class="hero-tile hero-tile-3" href="/en/preventivatore-energia/" style="--i:2">
-            <img src="/assets/preventivatore-live.webp" alt="Preventivatore Energia public entry with Cliente and Shop Assistant." width="800" height="560" loading="lazy">
-            <span>Preventivatore Energia</span>
+          <a class="hero-tile hero-tile-3" href="/en/home-assistant/" style="--i:2">
+            <img src="/assets/home-assistant-examples.svg" alt="Diagram of five sanitised Home Assistant examples." width="800" height="560" loading="lazy">
+            <span>Home Assistant</span>
           </a>
           <a class="hero-tile hero-tile-4" href="/en/smart-key-holder/" style="--i:3">
-            <img src="/assets/keyholder-wiring.webp" alt="Key holder drawer open, showing four microswitches and wiring." width="800" height="560" loading="lazy">
+            <img src="/assets/keyholder-diagram.webp" alt="Electrical diagram: 12 V supply, four microswitches in parallel between SW and L." width="800" height="560" loading="lazy">
             <span>Smart Key Holder</span>
           </a>
         </div>
@@ -127,20 +130,6 @@
             </div>
           </a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="person" class="person">
-      <div class="wrap person-inner">
-        <div class="person-photo">
-          <img src="/assets/portrait.webp" alt="Portrait of Maria Beatriz Ragucci Polato." width="132" height="132">
-        </div>
-        <div>
-          <p class="kicker">Experience since 2017</p>
-          <h2>Maria Beatriz Ragucci Polato</h2>
-          <p>Shop Assistant / Store Specialist, Fastweb + Vodafone, since 2017.</p>
-          <p>Computer Engineering studies at Politecnico di Milano.</p>
         </div>
       </div>
     </section>
