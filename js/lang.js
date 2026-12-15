@@ -3,8 +3,8 @@
   var path = location.pathname || "/";
 
   function currentLang() {
-    if (path === "/it" || path.indexOf("/it/") === 0) return "it";
-    return "en";
+    if (path === "/en" || path.indexOf("/en/") === 0) return "en";
+    return "it";
   }
 
   document.documentElement.lang = currentLang();
