@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home Assistant — Sanitised examples</title>
-  <meta name="description" content="Five automations from a personal installation, rewritten with generic entity IDs.">
+  <title>Home Assistant — Home automations</title>
+  <meta name="description" content="Personal Home Assistant examples: lighting, alarm, shutters and load management.">
   <link rel="canonical" href="https://mbrp95.github.io/en/home-assistant/">
   <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/home-assistant/">
   <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/home-assistant/">
   <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
-  <meta property="og:title" content="Home Assistant — Sanitised examples">
-  <meta property="og:description" content="Five automations from a personal installation, rewritten with generic entity IDs.">
+  <meta property="og:title" content="Home Assistant — Home automations">
+  <meta property="og:description" content="Personal Home Assistant examples: lighting, alarm, shutters and load management.">
   <meta property="og:url" content="https://mbrp95.github.io/en/home-assistant/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_GB">
@@ -18,13 +18,13 @@
   <meta property="og:image" content="https://mbrp95.github.io/assets/home-assistant-examples.svg">
   <meta name="theme-color" content="#173B63">
   <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
-  <meta property="og:image:alt" content="Home Assistant — Sanitised examples">
+  <meta property="og:image:alt" content="Home Assistant — Home automations">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -55,12 +55,12 @@
     <article class="blocks">
       <div class="wrap">
         <section class="block"><h2>The problem</h2><div class="body"><p>A house with an alarm, shutters, lights and a power limit needs routines that match how people leave, come back and sleep. Publishing the live configuration would also publish real device names and alarm details.</p></div></section>
-        <section class="block"><h2>The solution</h2><div class="body"><p>Five YAML files with placeholder entities: away mode, return-home, night mode (reads key_holder_active), awning wind protection, and load reduction.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>Five YAML files with generic entity IDs: away mode, return-home, night mode (reads key_holder_active), awning wind protection, and load reduction.</p></div></section>
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Away: alarm armed away, climate and lights off, shutters closed.</li><li>Return: disarm, light on, shutter, unlock. Alarm code is not in the file.</li><li>Night: living-room light off for five minutes, key_holder_active on, 20:00–06:00.</li><li>Awning from sensor.wind_speed (threshold 10, unit not declared); load from sensor.house_power (4500 / 3500, unit not declared).</li></ul></div></section>
         <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Home Assistant automation YAML only. No custom component and no pinned version. Physical key holder → smart relay → Home Assistant input is documented in the Smart Key Holder project.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>Deciding what should happen when the house is empty, asleep or over the power limit, and documenting that behaviour without publishing the live installation.</p></div></section>
-        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>Not a full live export. Not ready to import. Numeric thresholds are the values in the files; units are not declared. Whether every device in the real house follows the sequence is not re-tested from these files.</p></div></section>
-        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/home-assistant-examples.svg" alt="Five public YAML examples. Placeholder entity IDs. Units for numeric thresholds are not declared."><figcaption>Five public YAML examples. Placeholder entity IDs. Units for numeric thresholds are not declared.</figcaption></figure></div></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the routines — what should happen when the house is empty, asleep or over the power limit — and documented that behaviour without publishing the live installation.</p></div></section>
+        <section class="block"><h2>Scope</h2><div class="body"><p>Personal examples with generic entity IDs, not a drop-in import of a live house. Numeric thresholds are as written in the files.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/home-assistant-examples.svg" alt="Five public YAML examples with generic entity IDs."><figcaption>Five public YAML examples with generic entity IDs.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
@@ -70,8 +70,12 @@
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, Computer Engineering student at Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Third year, final year of the bachelor&#x27;s programme, Computer Engineering, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contact">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -58,20 +58,24 @@
         <section class="block"><h2>The solution</h2><div class="body"><p>Opening refuses if the previous day was not closed, compares the counted float with yesterday’s closing float, and writes cassaBackup.txt first. Closing refuses if the day was not opened. Expected float is opening + takings − envelopes + external amounts. Deposits append versamenti.txt. Closing appends report.txt.</p></div></section>
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Opening, closing, deposit and status from a console menu.</li><li>Printed difference when the count does not match, in either direction.</li><li>Text ledger, backup at opening, deposit log and closing report.</li></ul></div></section>
         <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>C++17, a single translation unit, iostream and fstream. No network, no database, no user account.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>The useful part is the procedure: what opening must compare, what closing must explain, and which totals the report must keep. The program was written with assistance around that procedure.</p></div></section>
-        
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the procedure: what opening must compare, what closing must explain, and which totals the report must keep. I tested those cases against the rules. The program was written with assistance around that procedure.</p></div></section>
+        <section class="block"><h2>Scope</h2><div class="body"><p>A personal C++ console exercise, not production till software. One ledger, one till.</p></div></section>
         <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/cash-terminal.webp" alt="Synthetic TEST DATA from a local run. Not operational cash figures."><figcaption>Synthetic TEST DATA from a local run. Not operational cash figures.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
       <a href="/en/home-assistant/">Previous: Home Assistant</a>
-      <a href="/en/pianificatore-turni/">Next: Pianificatore Turni</a>
+      <a href="/en/preventivatore-energia/">Next: Preventivatore Energia</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, Computer Engineering student at Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Third year, final year of the bachelor&#x27;s programme, Computer Engineering, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contact">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

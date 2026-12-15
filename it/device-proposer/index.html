@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
@@ -58,20 +58,24 @@
         <section class="block"><h2>La soluzione</h2><div class="body"><p>Tre ruoli, un’applicazione. Cliente: QR del negozio e PIN, domande guidate o ricerca, poi una proposta. Negozio: accende o spegne modelli, sceglie le promo visibili, gestisce QR e PIN — non cambia i prezzi generali. Admin: negozi, account, catalogo, prezzi, promozioni e quali store possono vendere un modello. L’abilitazione non è lo stock di magazzino.</p></div></section>
         <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Domande guidate, incluso budget e preferenze sulle specifiche.</li><li>Ricerca diretta se il cliente ha già una direzione.</li><li>Risultati limitati ai modelli abilitati per il negozio selezionato.</li><li>Percorsi store e admin; proposta stampabile o PDF.</li></ul></div></section>
         <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>GitHub Pages serve index.html. Store e admin usano Firebase Authentication. Firestore contiene profili, catalogo, abilitazioni e sessioni cliente. Una function Firebase inoltra le chiamate admin ammesse a un Cloudflare Worker privato. Sorgente e segreti del worker non sono nel repository pubblico.</p></div></section>
-        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il processo di vendita e il flusso di domande, scelto le regole di catalogo, testato il risultato e coordinato lo sviluppo con strumenti AI.</p></div></section>
-        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Le aree cliente e staff richiedono PIN o account; da questo portfolio non sono state esercitate. La “disponibilità” di negozio è abilitazione, non quantità a magazzino. La landing pubblica si apre.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il processo di vendita, le regole di catalogo e il flusso di domande, testato i casi d’uso e verificato il risultato rispetto a quei requisiti. Lo sviluppo ha usato strumenti di intelligenza artificiale: è un supporto, non il mio contributo principale.</p></div></section>
+        <section class="block"><h2>Confini di scopo</h2><div class="body"><p>L’abilitazione di negozio non è lo stock di magazzino: un modello può essere acceso per un punto vendita senza una quantità a magazzino. Progetto personale, non commissionato né adottato ufficialmente da Fastweb o Vodafone.</p></div></section>
         <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/listino-live.webp" alt="Landing pubblica."><figcaption>Landing pubblica.</figcaption></figure><figure class="half"><img class="shot" src="/assets/listino-quiz.webp" alt="Domanda di budget dal manuale. Prezzi dimostrativi." loading="lazy"><figcaption>Domanda di budget dal manuale. Prezzi dimostrativi.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/it/pianificatore-turni/">Precedente: Pianificatore Turni</a>
-      <a href="/it/preventivatore-energia/">Successivo: Preventivatore Energia</a>
+      <a href="/it/preventivatore-energia/">Precedente: Preventivatore Energia</a>
+      <a href="/it/pianificatore-turni/">Successivo: Pianificatore Turni</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, studentessa di Ingegneria Informatica al Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Terzo anno, ultimo del percorso triennale, Ingegneria Informatica, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contatti">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

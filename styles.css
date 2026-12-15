@@ -386,8 +386,27 @@ nav a:hover { color: var(--accent); }
   font-size: 12px;
   color: var(--muted);
   display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
   justify-content: space-between;
+  gap: 12px 24px;
 }
+
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.foot-links a {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.foot-links a:hover { color: var(--accent); }
 
 @media (prefers-reduced-motion: reduce) {
   .case:hover img { transform: none; }
@@ -541,7 +560,7 @@ nav a:hover { color: var(--accent); }
 
   .foot {
     flex-direction: column;
-    gap: 6px;
+    gap: 12px;
     padding-bottom: 32px;
   }
 

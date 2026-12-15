@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -46,9 +46,9 @@
   <main id="content">
     <header class="page-hero">
       <div class="wrap">
-        <p class="cat">01 · Workforce Planning</p>
+        <p class="cat">03 · Workforce Planning</p>
         <h1>Pianificatore Turni</h1>
-        <p class="lede">A browser planner that holds the month, the people, and Annual Leave / PTO accounts. It can run from a folder on the computer, or online with a store login. The interface is in Italian because that is the working language of the stores that use it.</p>
+        <p class="lede">A browser planner that holds the month, the people, and Annual Leave / PTO accounts. It can run from a folder on the computer, or online with a store login. The interface is in Italian, the working language of the stores I work in.</p>
         <div class="actions"><a class="button" href="https://mbrp95.github.io/PianificatoreTurni/" rel="noopener noreferrer">Live page</a><a class="button" href="https://github.com/MBRP95/PianificatoreTurni" rel="noopener noreferrer">Repository</a></div>
       </div>
     </header>
@@ -57,21 +57,25 @@
         <section class="block"><h2>The problem</h2><div class="body"><p>The company did not provide a dedicated tool to calculate and monitor remaining Annual Leave and PTO. Without reliable accrued, used and remaining balances, annual workforce planning was difficult. Shifts, rest days and overtime still had to meet in the same view, and HR still needed an Excel file.</p></div></section>
         <section class="block"><h2>The solution</h2><div class="body"><p>One planner combines the monthly shift grid with Annual Leave and PTO balances. Offline, the archive stays in a local folder (the documented path is OneDrive). Online, each store signs in; Firebase Authentication checks the password and Firestore keeps that store’s year archive. Excel files are produced on the computer.</p></div></section>
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Monthly shift grid: hours, rest, public holidays, Annual Leave, overtime and other absence marks.</li><li>Annual Leave and PTO view, with month-by-month matured, taken and remaining balances.</li><li>Excel export for the month (HR), the year, the annual leave plan and hours worked per day.</li><li>Employee records for the store; offline folder open/save; online admin and store accounts.</li></ul></div></section>
-        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Browser login (index.html) and planner (planner/index.html). ExcelJS is vendored. Online path: Firebase Authentication and Cloud Firestore. A store reaches only its own shop. The first admin can be created only while settings/initialized does not exist; that document already exists on the live project. App Check is documented, not enforced.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the requirements and the workflow, chose the functions, tested the result and coordinated development using AI tools.</p></div></section>
-        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>The public copy has no sample shift archives. Password reset for some accounts still needs the Firebase console. App Check is not enforced. Screenshots of named-store rosters are not used on this site; Demo Store images are synthetic.</p></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Browser login and planner. ExcelJS is included in the project. Online path: Firebase Authentication and Cloud Firestore. Each store account reaches only its own shop archive.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the requirements and the operating rules, chose the workflow, tested the use cases and checked the result against those requirements. Implementation used AI-assisted tools; that was support, not the core of my contribution.</p></div></section>
+        <section class="block"><h2>Scope</h2><div class="body"><p>Personal project, not commissioned or officially adopted by Fastweb or Vodafone. Public screenshots use a synthetic Demo Store, not a named live roster. The public copy does not include real shift archives.</p></div></section>
         <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/turni-live.webp" alt="Public login. No live roster is shown."><figcaption>Public login. No live roster is shown.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-schedule.png" alt="Demo Store shift grid with fictional names." loading="lazy"><figcaption>Demo Store shift grid with fictional names.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-leave.png" alt="Demo Store Annual Leave and PTO balances, fictional names." loading="lazy"><figcaption>Demo Store Annual Leave and PTO balances, fictional names.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-architecture.svg" alt="Login, planner, local folder, Firebase Authentication and Firestore." loading="lazy"><figcaption>Login, planner, local folder, Firebase Authentication and Firestore.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/en/cash-management/">Previous: Cash Management System</a>
-      <a href="/en/device-proposer/">Next: Device Proposer</a>
+      <a href="/en/device-proposer/">Previous: Device Proposer</a>
+      <a href="/en/smart-key-holder/">Next: Smart Key Holder</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, Computer Engineering student at Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Third year, final year of the bachelor&#x27;s programme, Computer Engineering, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contact">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
@@ -58,20 +58,24 @@
         <section class="block"><h2>La soluzione</h2><div class="body"><p>Un portachiavi a muro commerciale con cassetto e quattro ganci doppi. Ogni gancio è accoppiato a un microswitch a leva a rullo: il peso della chiave chiude un contatto. I quattro contatti condividono un ingresso su uno smart relay a 12 V. Il relay segnala il contatto a Home Assistant, che decide cosa fa l’allarme.</p></div></section>
         <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Adattamento meccanico di un prodotto esistente, non un nuovo contenitore.</li><li>Quattro microswitch SPDT a leva a rullo, cablati in parallelo.</li><li>Alimentazione 12 V DC per il relay; I e O inutilizzati nello schema pubblicato.</li><li>Home Assistant possiede la routine d’allarme. L’esempio notte legge key_holder_active.</li></ul></div></section>
         <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>Chiave sul gancio → microswitch chiude → SW verso L (GND) → ingresso smart relay → Home Assistant. Un ingresso condiviso non dice quale gancio si è mosso. Nel repository non sono descritti microcontrollore, modulo radio o PCB custom.</p></div></section>
-        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Definizione del problema, adattamento meccanico, scelte di cablaggio e decisione di lasciare la logica d’allarme in Home Assistant.</p></div></section>
-        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Un solo ingresso condiviso. In questa versione non ci sono LED di stato né avvisatore. Non c’è demo live né firmware da flashare. Gli esempi Home Assistant collegati sono placeholder sanitizzati, non un export live.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il problema, scelto l’adattamento meccanico e il cablaggio, e deciso di lasciare la logica d’allarme in Home Assistant. Ho verificato l’azione fisica rispetto a quel comportamento previsto.</p></div></section>
+        <section class="block"><h2>Confini di scopo</h2><div class="body"><p>Un solo ingresso condiviso, quindi il sistema non distingue quale gancio si muove. Progetto personale; non c’è una demo pubblica.</p></div></section>
         <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Fotografia del cassetto dal repository."><figcaption>Fotografia del cassetto dal repository.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati." loading="lazy"><figcaption>Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/it/preventivatore-energia/">Precedente: Preventivatore Energia</a>
+      <a href="/it/pianificatore-turni/">Precedente: Pianificatore Turni</a>
       <a href="/it/home-assistant/">Successivo: Home Assistant</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, studentessa di Ingegneria Informatica al Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Terzo anno, ultimo del percorso triennale, Ingegneria Informatica, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contatti">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

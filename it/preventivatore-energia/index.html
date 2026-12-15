@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
@@ -46,7 +46,7 @@
   <main id="content">
     <header class="page-hero">
       <div class="wrap">
-        <p class="cat">03 · Strumenti commerciali</p>
+        <p class="cat">01 · Strumenti commerciali</p>
         <h1>Preventivatore Energia</h1>
         <p class="lede">La stessa applicazione ha due ingressi: Cliente, per vedere le offerte che stanno, e Shop Assistant, per costruire il preventivo, tenerlo in una cartella ed esportare un PDF. L’interfaccia è in italiano.</p>
         <div class="actions"><a class="button" href="https://mbrp95.github.io/Preventivatore/" rel="noopener noreferrer">Pagina live</a><a class="button" href="https://github.com/MBRP95/Preventivatore" rel="noopener noreferrer">Repository</a></div>
@@ -58,20 +58,24 @@
         <section class="block"><h2>La soluzione</h2><div class="body"><p>Dati cliente e consulente, poi luce, gas o entrambi. Il confronto include varianti Fix, Flex e Flat mostrate in interfaccia. Anteprima prima del salvataggio. Archivio locale in una cartella. Generazione PDF. L’editor listini è separato dal singolo preventivo. Su GitHub Pages il percorso Shop Assistant usa Firebase Authentication.</p></div></section>
         <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Ingresso Cliente e Shop Assistant.</li><li>Luce, gas o entrambi; varianti Fix, Flex e Flat in interfaccia.</li><li>Anteprima, archivio locale e PDF.</li><li>Editor listini (modifica_listini.html).</li></ul></div></section>
         <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>HTML, CSS e JavaScript, libreria PDF inclusa, Firebase Authentication e Firestore, Cloudflare Worker per azioni admin protette. I segreti del worker sono variabili d’ambiente, non file nel repository.</p></div></section>
-        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Il lavoro è l’analisi commerciale: quali domande deve fare il preventivo, quali promozioni si possono combinare e cosa il cliente deve ricevere su carta. Lo sviluppo è stato coordinato con AI e verificato su quel flusso.</p></div></section>
-        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>La pagina di ingresso pubblica si apre. Il flusso di preventivo autenticato non è stato ri-testato da questo portfolio, perché servono credenziali di negozio. Il percorso pubblico /api/public-index risponde HTTP 404; questo sito non afferma che tutte le API funzionino. Non è mostrato uno screenshot di preventivo, perché un preventivo reale conterrebbe dati cliente.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito le regole commerciali: quali domande deve fare il preventivo, quali promozioni si possono combinare e cosa il cliente deve ricevere su carta. Ho scelto il flusso, testato quei casi d’uso e verificato il risultato rispetto ai requisiti. Lo sviluppo ha usato strumenti di intelligenza artificiale: è un supporto, non il mio contributo principale.</p></div></section>
+        <section class="block"><h2>Confini di scopo</h2><div class="body"><p>Nessun preventivo reale è mostrato, per tutela dei dati cliente. Progetto personale, non commissionato né adottato ufficialmente da Fastweb o Vodafone.</p></div></section>
         <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/preventivatore-live.webp" alt="Pagina di ingresso pubblica. Nessun preventivo cliente."><figcaption>Pagina di ingresso pubblica. Nessun preventivo cliente.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/it/device-proposer/">Precedente: Device Proposer</a>
-      <a href="/it/smart-key-holder/">Successivo: Smart Key Holder</a>
+      <a href="/it/cash-management/">Precedente: Cash Management System</a>
+      <a href="/it/device-proposer/">Successivo: Device Proposer</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, studentessa di Ingegneria Informatica al Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Terzo anno, ultimo del percorso triennale, Ingegneria Informatica, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contatti">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

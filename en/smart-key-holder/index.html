@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -58,20 +58,24 @@
         <section class="block"><h2>The solution</h2><div class="body"><p>A commercial wall key holder with a drawer and four double hooks. Each hook is coupled to a roller-lever microswitch so the weight of a key closes a contact. The four contacts share one input on a 12 V smart relay. The relay reports the contact to Home Assistant, which decides what the alarm does.</p></div></section>
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Mechanical adaptation of an existing product, not a new enclosure.</li><li>Four SPDT roller-lever microswitches, wired in parallel.</li><li>12 V DC supply for the relay; I and O unused in the published diagram.</li><li>Home Assistant owns the alarm routine. The night example reads key_holder_active.</li></ul></div></section>
         <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Key on hook → microswitch closes → SW to L (GND) → smart relay input → Home Assistant. One shared input cannot tell which hook moved. No microcontroller, radio module or custom PCB is described in the repository.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>Problem definition, mechanical adaptation, wiring decisions and the choice to keep the alarm logic in Home Assistant.</p></div></section>
-        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>One shared input. No status LED or sounder in this version. There is no live demo and no firmware to flash. Related Home Assistant examples are sanitised placeholders, not a live export.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the problem, chose the mechanical adaptation and the wiring, and decided to keep the alarm logic in Home Assistant. I tested the physical action against that intended behaviour.</p></div></section>
+        <section class="block"><h2>Scope</h2><div class="body"><p>A single shared input, so the system cannot tell which hook moved. Personal project; there is no public live demo.</p></div></section>
         <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Repository photograph of the drawer."><figcaption>Repository photograph of the drawer.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused." loading="lazy"><figcaption>Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/en/preventivatore-energia/">Previous: Preventivatore Energia</a>
+      <a href="/en/pianificatore-turni/">Previous: Pianificatore Turni</a>
       <a href="/en/home-assistant/">Next: Home Assistant</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, Computer Engineering student at Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Third year, final year of the bachelor&#x27;s programme, Computer Engineering, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contact">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live12">
-  <script defer src="/js/lang.js?v=live12"></script>
+  <link rel="stylesheet" href="/styles.css?v=live13">
+  <script defer src="/js/lang.js?v=live13"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -58,20 +58,24 @@
         <section class="block"><h2>The solution</h2><div class="body"><p>Three roles, one application. Customer: store QR then PIN, guided questions or direct search, then a proposal. Store: turn models on or off for this shop, choose visible promotions, manage QR and PIN — the store does not change general prices. Admin: shops, accounts, catalogue, prices, promotions and which stores may sell a model. Enablement is not warehouse stock.</p></div></section>
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Guided questions including budget and specification preferences.</li><li>Direct search when the customer already knows the direction.</li><li>Results limited to models enabled for the selected store.</li><li>Store and admin paths; printable or PDF proposal.</li></ul></div></section>
         <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>GitHub Pages serves index.html. Store and admin use Firebase Authentication. Firestore holds profiles, catalogue, store enablement and client sessions. A Firebase function forwards allowed admin calls to a private Cloudflare Worker. Worker source and secrets are not in the public repository.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the sales process and the question flow, chose the catalogue rules, tested the result and coordinated development using AI tools.</p></div></section>
-        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>Customer and staff areas need a PIN or an account; those paths were not exercised from this portfolio. Store “availability” is enablement, not a stock quantity. The public landing page loads.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the sales process, the catalogue rules and the question flow, tested the use cases and checked the result against those requirements. Implementation used AI-assisted tools; that was support, not the core of my contribution.</p></div></section>
+        <section class="block"><h2>Scope</h2><div class="body"><p>Store enablement is not warehouse stock: a model can be on for a shop without a quantity on hand. Personal project, not commissioned or officially adopted by Fastweb or Vodafone.</p></div></section>
         <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/listino-live.webp" alt="Public landing page."><figcaption>Public landing page.</figcaption></figure><figure class="half"><img class="shot" src="/assets/listino-quiz.webp" alt="Guided budget question from the project manual. Demonstration prices." loading="lazy"><figcaption>Guided budget question from the project manual. Demonstration prices.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
-      <a href="/en/pianificatore-turni/">Previous: Pianificatore Turni</a>
-      <a href="/en/preventivatore-energia/">Next: Preventivatore Energia</a>
+      <a href="/en/preventivatore-energia/">Previous: Preventivatore Energia</a>
+      <a href="/en/pianificatore-turni/">Next: Pianificatore Turni</a>
     </nav>
   </main>
   <footer>
     <div class="wrap foot">
-      <p>Maria Beatriz Ragucci Polato, Computer Engineering student at Politecnico di Milano.</p>
-      <p>MBRP</p>
+      <p>Maria Beatriz Ragucci Polato. Third year, final year of the bachelor&#x27;s programme, Computer Engineering, Politecnico di Milano.</p>
+            <nav class="foot-links" aria-label="Contact">
+        <a href="mailto:mariab.ragucci@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/maria-beatriz-ragucci-polato-40354a128" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>
