@@ -59,7 +59,7 @@
         <section class="block"><h2>Main features</h2><div class="body"><ul><li>Opening, closing, deposit and status from a console menu.</li><li>Printed difference when the count does not match, in either direction.</li><li>Text ledger, backup at opening, deposit log and closing report.</li></ul></div></section>
         <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>C++17, a single translation unit, iostream and fstream. No network, no database, no user account.</p></div></section>
         <section class="block"><h2>My contribution</h2><div class="body"><p>The useful part is the procedure: what opening must compare, what closing must explain, and which totals the report must keep. The program was written with assistance around that procedure.</p></div></section>
-        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>Verified defects: starting with no cassa.txt did not return; first-time setup can abort on a later read; when a mismatched closing count is accepted, the console message is right but the saved error total stays 0.00. Non-numeric input can abort. One ledger, one till. Not a production-ready business system.</p></div></section>
+        
         <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/cash-terminal.webp" alt="Synthetic TEST DATA from a local run. Not operational cash figures."><figcaption>Synthetic TEST DATA from a local run. Not operational cash figures.</figcaption></figure></div></div></section>
       </div>
     </article>
