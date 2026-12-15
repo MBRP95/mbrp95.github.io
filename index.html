@@ -22,157 +22,149 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=inspo11">
-  <script defer src="/js/lang.js?v=inspo11"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=live12">
+  <script defer src="/js/lang.js?v=live12"></script>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/">
-        <img class="brand-photo" src="/assets/portrait.webp" alt="Ritratto di Maria Beatriz Ragucci Polato." width="88" height="88">
-        <span class="brand-name">Maria Beatriz<br>Ragucci Polato</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="brand" href="/">Maria Beatriz Ragucci Polato</a>
       <nav class="nav" id="site-nav" aria-label="Principale">
         <a href="/#work">Lavori</a>
         <a href="/#about">Percorso</a>
         <a href="/#how">Metodo</a>
         <a href="/#contact">Contatti</a>
         <span class="lang" aria-label="Lingua">
-          <a href="/en/" data-lang="en" aria-current="false">EN</a>
-          <span aria-hidden="true">/</span>
-          <a href="/" data-lang="it" aria-current="true">IT</a>
+          <a href="/en/" data-lang="en" aria-current="false">EN</a> / <b>IT</b>
         </span>
       </nav>
     </div>
   </header>
 
   <main id="content">
-    <section class="hero">
-      <div class="wrap hero-split">
-        <div class="hero-copy">
-          <p class="kicker">Commercio × Ingegneria × Digitale</p>
-          <h1>Trasformare esigenze reali in soluzioni pratiche.</h1>
-          <p class="lede">Unisco esperienza commerciale, studi di ingegneria e sviluppo assistito da AI per trasformare problemi operativi in strumenti digitali utili.</p>
-          <a class="button" href="#work">Vedi i lavori</a>
+    <section class="hero wrap">
+      <figure class="hero-photo">
+        <img src="/assets/portrait.webp" alt="Ritratto di Maria Beatriz Ragucci Polato." width="709" height="960">
+      </figure>
+      <div class="hero-copy">
+        <p class="kicker">Commercio × Ingegneria × Soluzioni digitali</p>
+        <h1>Dalle esigenze delle persone alle soluzioni concrete.</h1>
+        <p class="lede">Sono una studentessa di Ingegneria Informatica al Politecnico di Milano e lavoro nel settore delle telecomunicazioni dal 2017. Nel mio lavoro unisco vendita consulenziale, conoscenza dei prodotti e dei servizi e supporto al cliente, con l’obiettivo di individuare la soluzione più adatta a ogni esigenza.</p>
+        <p class="lede">Accanto all’esperienza professionale, porto avanti progetti personali in ambito digitale e tecnologico, utilizzando anche strumenti di intelligenza artificiale per trasformare idee e necessità operative in strumenti funzionanti.</p>
+        <div class="row-btns">
+          <a class="btn" href="#work">Vedi i lavori</a>
+          <a class="btn ghost" href="/cv/Maria_Beatriz_Ragucci_Polato_IT.pdf?v=3">Scarica CV</a>
         </div>
-        <div class="hero-mosaic" aria-label="Immagini dei progetti">
-          
-          <a class="hero-tile hero-tile-1" href="/it/pianificatore-turni/" style="--i:0">
-            <img src="/assets/turni-live.webp" alt="Login pubblico. Nessun tabellone reale." width="800" height="560">
-            <span>Pianificatore Turni</span>
-          </a>
-          <a class="hero-tile hero-tile-2" href="/it/device-proposer/" style="--i:1">
-            <img src="/assets/listino-live.webp" alt="Landing pubblica di Device Proposer." width="800" height="560" loading="lazy">
-            <span>Device Proposer</span>
-          </a>
-          <a class="hero-tile hero-tile-3" href="/it/cash-management/" style="--i:2">
-            <img src="/assets/cash-terminal.webp" alt="TEST DATA sintetici da un’esecuzione locale. Non sono cifre operative." width="800" height="560" loading="lazy">
-            <span>Cash Management System</span>
-          </a>
-          <a class="hero-tile hero-tile-4" href="/it/smart-key-holder/" style="--i:3">
-            <img src="/assets/keyholder-diagram.webp" alt="Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L." width="800" height="560" loading="lazy">
-            <span>Smart Key Holder</span>
-          </a>
+        <div class="facts">
+          <p><b>Dal 2017</b><span>Fastweb + Vodafone</span></p>
+          <p><b>PoliMi</b><span>Ingegneria Informatica, in corso</span></p>
         </div>
-      </div>
-      <div class="wrap stats-bar">
-        <p>Esperienza dal 2017</p>
       </div>
     </section>
 
-    <section id="work">
+    <section class="band" id="work">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Lavori selezionati</h2>
-          <p>Una selezione di progetti su bisogni operativi reali: dalla pianificazione del personale agli strumenti di vendita e all’automazione.</p>
+        <div class="band-head">
+          <h2>Lavori</h2>
+          <p>Alcuni progetti personali.</p>
         </div>
-        <div class="work-board">
-          
-        <a class="work-feature" href="/it/pianificatore-turni/">
-          <figure>
-            <img src="/assets/turni-schedule.png" alt="Griglia turni Demo Store con nomi fittizi, riposi e ore." width="1280" height="720" fetchpriority="high">
-            <span class="chip">01 / Pianificazione del personale</span>
-            <span class="chip chip-ink">In evidenza</span>
-          </figure>
-          <h3>Pianificatore Turni</h3>
-          <p>Pianificazione turni e gestione dei saldi ferie e PAR.</p>
-          <span class="text-link">Apri il caso</span>
+        
+      <article class="case">
+        <a class="case-media" href="/it/device-proposer/">
+          <span class="idx">01</span>
+          <img src="/assets/listino-quiz.webp" alt="Domanda guidata in Device Proposer." width="800" height="500">
         </a>
-          <div class="work-stack">
-          <a class="work-row" href="/it/device-proposer/">
-            <figure><img src="/assets/listino-quiz.webp" alt="Domanda di budget guidata in Device Proposer. Prezzi dimostrativi." width="400" height="250" loading="lazy"></figure>
-            <div>
-              <span class="chip">02 / Sales enablement</span>
-              <h3>Device Proposer</h3>
-              <p>Raccomandazione guidata di smartphone in base alle esigenze del cliente e alle offerte abilitate per il negozio.</p>
-              <span class="text-link">Apri il caso</span>
-            </div>
-          </a>
-          <a class="work-row" href="/it/preventivatore-energia/">
-            <figure><img src="/assets/preventivatore-live.webp" alt="Ingresso pubblico di Preventivatore Energia con Cliente e Shop Assistant." width="400" height="250" loading="lazy"></figure>
-            <div>
-              <span class="chip">03 / Strumenti commerciali</span>
-              <h3>Preventivatore Energia</h3>
-              <p>Flusso di preventivo luce e gas con generazione PDF.</p>
-              <span class="text-link">Apri il caso</span>
-            </div>
-          </a>
-          <a class="work-row" href="/it/smart-key-holder/">
-            <figure><img src="/assets/keyholder-wiring.webp" alt="Cassetto del portachiavi aperto, con quattro microswitch e cablaggio." width="400" height="250" loading="lazy"></figure>
-            <div>
-              <span class="chip">04 / IoT e automazione</span>
-              <h3>Smart Key Holder</h3>
-              <p>Portachiavi fisico integrato con uno smart relay e Home Assistant.</p>
-              <span class="text-link">Apri il caso</span>
-            </div>
-          </a>
+        <div class="case-text">
+          <p class="kicker">Supporto alla vendita consulenziale</p>
+          <h3>Device Proposer</h3>
+          <p>Uno strumento che accompagna il cliente nella scelta dello smartphone attraverso domande sulle sue esigenze e preferenze. La proposta considera i modelli e le offerte effettivamente abilitati per il singolo negozio.</p>
+          <a class="link" href="/it/device-proposer/">Caso studio</a>
+        </div>
+      </article>
+      <article class="case reverse">
+        <a class="case-media" href="/it/preventivatore-energia/">
+          <span class="idx">02</span>
+          <img src="/assets/preventivatore-live.webp" alt="Ingresso pubblico di Preventivatore Energia." width="800" height="500">
+        </a>
+        <div class="case-text">
+          <p class="kicker">Preparazione di preventivi</p>
+          <h3>Preventivatore Energia</h3>
+          <p>Uno strumento per preparare preventivi luce e gas partendo dai dati di consumo e dalle esigenze del cliente. Permette di configurare le offerte e generare un documento PDF da utilizzare in negozio.</p>
+          <a class="link" href="/it/preventivatore-energia/">Caso studio</a>
+        </div>
+      </article>
+      <article class="case">
+        <a class="case-media" href="/it/pianificatore-turni/">
+          <span class="idx">03</span>
+          <img src="/assets/turni-schedule.png" alt="Griglia turni Demo Store." width="800" height="500">
+        </a>
+        <div class="case-text">
+          <p class="kicker">Pianificazione del personale</p>
+          <h3>Pianificatore Turni</h3>
+          <p>Un’applicazione nel browser per organizzare turni, riposi, straordinari, ferie e permessi (PAR). Integra la pianificazione con il monitoraggio dei residui individuali e consente di esportare i dati in Excel.</p>
+          <a class="link" href="/it/pianificatore-turni/">Caso studio</a>
+        </div>
+      </article>
+      <article class="case reverse">
+        <a class="case-media" href="/it/smart-key-holder/">
+          <span class="idx">04</span>
+          <img src="/assets/keyholder-wiring.webp" alt="Cassetto del portachiavi con microswitch." width="800" height="500">
+        </a>
+        <div class="case-text">
+          <p class="kicker">IoT e automazione</p>
+          <h3>Smart Key Holder</h3>
+          <p>Un portachiavi fisico integrato con microswitch, relè smart e Home Assistant. Quando si appende la chiave, il sistema rileva l’azione e attiva la modalità di allarme; quando viene rimossa, può attivare la procedura opposta.</p>
+          <a class="link" href="/it/smart-key-holder/">Caso studio</a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="band navy" id="about">
+      <div class="wrap">
+        <div class="band-head">
+          <h2>Percorso</h2>
+          <p>Esperienza commerciale e formazione tecnica.</p>
+        </div>
+        <div class="about-grid">
+          <div>
+            <h3>Ruolo</h3>
+            <p>Lavoro come Shop Assistant / Store Specialist presso Fastweb + Vodafone dal 2017. Mi occupo di vendita consulenziale, gestione della relazione con il cliente e supporto tecnico su prodotti e servizi di telecomunicazione.</p>
+          </div>
+          <div>
+            <h3>Operatività</h3>
+            <p>Utilizzo quotidianamente Salesforce per la gestione del cliente e delle attività commerciali. Mi occupo inoltre del reporting Excel per quattro punti vendita, raccogliendo e analizzando dati di vendita, KPI e risultati attraverso tabelle pivot.</p>
+            <p>I progetti presentati in questo portfolio sono iniziative personali, sviluppate al di fuori delle mie attività aziendali.</p>
+          </div>
+          <div>
+            <h3>Formazione</h3>
+            <p>Attualmente frequento il terzo anno di Ingegneria Informatica al Politecnico di Milano. Il percorso universitario affianca alla mia esperienza sul campo una preparazione tecnica e un approccio strutturato all’analisi dei problemi.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="about">
-      <div class="wrap bg-board">
-        <div>
-          <h2>Percorso</h2>
-          <p>Dal 2017 lavoro come Shop Assistant / Store Specialist presso Fastweb + Vodafone. Il lavoro è vendita consulenziale, gestione della relazione con il cliente e supporto tecnico su prodotti e servizi di telecomunicazione.</p>
+    <section class="band" id="how">
+      <div class="wrap">
+        <div class="band-head">
+          <h2>Metodo</h2>
+          <p>Come trasformo un’esigenza in uno strumento utilizzabile.</p>
         </div>
-        <div>
-          <h3>Esperienza professionale</h3>
-          <p><strong>Shop Assistant / Store Specialist, Fastweb + Vodafone</strong> (2017 – oggi).</p>
-          <p>Nell’operatività quotidiana uso Salesforce SFDC per il processo commerciale e il cliente. Produco reporting Excel su quattro punti vendita: monitoraggio KPI, report di vendita e tabelle pivot.</p>
-          <p>I progetti in questo sito sono personali. Non sono stati commissionati, adottati o usati ufficialmente da Fastweb o Vodafone.</p>
-        </div>
-        <div>
-          <h3>Formazione</h3>
-          <p>Studi di Ingegneria Informatica al Politecnico di Milano.</p>
-          <p>Studio Ingegneria Informatica al Politecnico di Milano. Uso questa combinazione per vedere dove un processo operativo si interrompe, definire cosa deve fare uno strumento e coordinare lo sviluppo con strumenti di AI. Verifico il risultato rispetto alla regola di business.</p>
+        <div class="steps">
+          <article><div class="n">01</div><h3>Osservare</h3><p>Parto dalla situazione concreta: chi utilizzerà lo strumento, quale problema deve risolvere e quali informazioni sono necessarie.</p></article>
+          <article><div class="n">02</div><h3>Definire</h3><p>Individuo requisiti, regole, permessi ed eccezioni. Stabilisco cosa deve fare lo strumento e quali situazioni deve gestire o impedire.</p></article>
+          <article><div class="n">03</div><h3>Progettare</h3><p>Definisco il funzionamento prima dello sviluppo: flussi operativi, casi particolari e modalità di utilizzo, anche senza connessione quando necessario.</p></article>
+          <article><div class="n">04</div><h3>Realizzare</h3><p>Seguo lo sviluppo con il supporto di strumenti di intelligenza artificiale, verificando che le funzionalità rispondano ai requisiti definiti.</p></article>
+          <article><div class="n">05</div><h3>Verificare e documentare</h3><p>Metto alla prova il risultato, controllo i diversi casi d’uso, identifico i limiti e preparo istruzioni per consentire anche ad altre persone di utilizzare lo strumento.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="how">
-      <div class="wrap method-board">
-        <div class="method-intro">
-          <h2>Il mio metodo</h2>
-          <p>Un modo pratico per trasformare un vincolo operativo in uno strumento che un negozio possa usare.</p>
-        </div>
-        <div class="method-steps">
-          <article><div class="num">01</div><h3>Capire</h3><p>Analizzo il problema e il contesto operativo: chi fa il passo, cosa deve vedere e cosa non deve perdersi.</p></article>
-          <article><div class="num">02</div><h3>Definire</h3><p>Traduco le esigenze in requisiti e funzionalità. Scrivo chi può cambiare un valore e cosa il sistema deve rifiutare.</p></article>
-          <article><div class="num">03</div><h3>Progettare</h3><p>Definisco flussi, logica e comportamento dello strumento prima dell’implementazione, inclusi i percorsi offline e le eccezioni.</p></article>
-          <article><div class="num">04</div><h3>Costruire con AI</h3><p>Coordino l’implementazione con strumenti di sviluppo assistito da AI. Scelgo le funzioni e tengo visibile la regola commerciale.</p></article>
-          <article><div class="num">05</div><h3>Testare e raffinare</h3><p>Verifico il risultato, documento i difetti invece di nasconderli e raffino il flusso finché il documento di consegna è utilizzabile.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap more-board">
-        <div>
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head">
           <h2>Altri progetti</h2>
           <p>Altre soluzioni ed esperimenti.</p>
         </div>
@@ -189,23 +181,21 @@
       </div>
     </section>
 
-    <section id="contact" class="cta">
-      <div class="wrap cta-board">
-        <h2>Costruiamo qualcosa di utile.</h2>
-        <div>
-          <p>GitHub è il profilo pubblico. LinkedIn e email non sono pubblicati lì.</p>
-          <div class="actions">
-            <a class="button ghost" href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
-            <a class="button" href="/cv/Maria_Beatriz_Ragucci_Polato_IT.pdf?v=3" download>Scarica CV</a>
-          </div>
+    <section class="band navy" id="contact">
+      <div class="wrap cta-block">
+        <h2>Capire l’esigenza. Individuare la soluzione giusta.</h2>
+        <p>GitHub è il mio profilo pubblico. LinkedIn e indirizzo email non sono pubblicati su questo sito.</p>
+        <div class="row-btns">
+          <a class="btn" href="/cv/Maria_Beatriz_Ragucci_Polato_IT.pdf?v=3">Scarica CV</a>
+          <a class="btn ghost" href="https://github.com/MBRP95" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </section>
   </main>
   <footer>
-    <div class="wrap">
-      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
-      <p class="mark">MBRP</p>
+    <div class="wrap foot">
+      <p>Maria Beatriz Ragucci Polato, studentessa di Ingegneria Informatica al Politecnico di Milano.</p>
+      <p>MBRP</p>
     </div>
   </footer>
 </body>
