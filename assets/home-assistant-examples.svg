@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Home Assistant examples</title>
+  <desc id="desc">Five sanitized automations: away mode, return home, night mode with the key holder, awning wind protection, and load reduction. Entity IDs are placeholders.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; fill: #1a2421; }
+    .box { fill: #fbfaf6; stroke: #1a2421; stroke-width: 1.5; }
+    .accent { fill: #0c4f44; }
+    .label { font-size: 14px; font-weight: 650; }
+    .small { font-size: 12px; fill: #3e4743; }
+    .head { font-size: 13px; font-weight: 650; fill: #fbfaf6; }
+  </style>
+  <rect width="960" height="360" fill="#f4f1ea"/>
+  <text x="32" y="38" class="label">Home Assistant — five sanitized examples</text>
+  <text x="32" y="58" class="small">Placeholder entity IDs only. Not a live export of the house.</text>
+
+  <rect class="accent" x="32" y="80" width="896" height="34" rx="4"/>
+  <text x="48" y="102" class="head">Physical key holder → smart relay → Home Assistant input</text>
+
+  <rect class="box" x="32" y="132" width="172" height="112" rx="4"/>
+  <text x="44" y="158" class="label">Away</text>
+  <text x="44" y="180" class="small">Alarm armed away</text>
+  <text x="44" y="198" class="small">Climate and lights off</text>
+  <text x="44" y="216" class="small">Shutters closed</text>
+
+  <rect class="box" x="216" y="132" width="172" height="112" rx="4"/>
+  <text x="228" y="158" class="label">Return</text>
+  <text x="228" y="180" class="small">Arrival input</text>
+  <text x="228" y="198" class="small">Disarm, light on</text>
+  <text x="228" y="216" class="small">Code not in the file</text>
+
+  <rect class="box" x="400" y="132" width="172" height="112" rx="4"/>
+  <text x="412" y="158" class="label">Night</text>
+  <text x="412" y="180" class="small">Living-room light off</text>
+  <text x="412" y="198" class="small">key_holder_active</text>
+  <text x="412" y="216" class="small">Arm home, 20:00–06:00</text>
+
+  <rect class="box" x="584" y="132" width="172" height="112" rx="4"/>
+  <text x="596" y="158" class="label">Awning</text>
+  <text x="596" y="180" class="small">sensor.wind_speed</text>
+  <text x="596" y="198" class="small">Threshold 10</text>
+  <text x="596" y="216" class="small">Unit not declared</text>
+
+  <rect class="box" x="768" y="132" width="160" height="112" rx="4"/>
+  <text x="780" y="158" class="label">Load</text>
+  <text x="780" y="180" class="small">sensor.house_power</text>
+  <text x="780" y="198" class="small">4500 / 3500</text>
+  <text x="780" y="216" class="small">Unit not declared</text>
+
+  <rect class="box" x="32" y="264" width="896" height="64" rx="4"/>
+  <text x="48" y="292" class="label">What is not in this repository</text>
+  <text x="48" y="312" class="small">Real device names, IP addresses, tokens, alarm codes and the live Home Assistant dashboard are omitted on purpose.</text>
+</svg>

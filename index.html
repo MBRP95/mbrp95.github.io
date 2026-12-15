@@ -70,12 +70,13 @@
             <p class="role">Role: I defined the requirements and the workflow, chose the functions, tested the result and coordinated development using AI tools.</p>
           </div>
           <figure>
+            <img class="shot" src="assets/turni-live.webp" alt="Public login page of Pianificatore Turni: navy and yellow layout, username and password fields, Entra button. No live roster is shown.">
             <div class="shot-row">
               <img class="shot" src="assets/turni-schedule.png" alt="Shift grid for November 2026 at Demo Store, with fictional names, rest days, leave and working hours.">
               <img class="shot" src="assets/turni-leave.png" alt="Leave and PAR balance table for November 2026 using fictional employee names.">
             </div>
             <img class="shot" src="assets/turni-architecture.svg" alt="Diagram of the planner: browser login, shift and leave planning, a local folder, Firebase Authentication and Firestore.">
-            <figcaption>Synthetic demonstration data from the project manual (Demo Store). Not a live roster. The public repository does not include sample shift archives.</figcaption>
+            <figcaption>Live public login, then Demo Store screenshots from the project manual. Not a live roster. The public repository does not include sample shift archives.</figcaption>
           </figure>
         </article>
 
@@ -120,7 +121,7 @@
             <p class="role">Role: translating the commercial rules into the quotation workflow, then testing the result and coordinating development using AI tools. The live page opens; the signed-in quotation flow was not re-tested for this portfolio.</p>
           </div>
           <figure>
-            <img class="shot" src="assets/preventivatore-home.png" alt="Preventivatore Energia home page with two choices: Cliente and Shop Assistant.">
+            <img class="shot" src="assets/preventivatore-live.webp" alt="Preventivatore Energia live home page with two choices: Cliente and Shop Assistant.">
             <figcaption>Public entry page, captured from the live site. No customer quotation is shown.</figcaption>
           </figure>
         </article>
@@ -143,8 +144,9 @@
             <p class="role">The repository is ListinoSmartphones. The product name on screen is Device Proposer. Role: I defined the sales process and the question flow, chose the catalogue rules, tested the result and coordinated development using AI tools.</p>
           </div>
           <figure>
+            <img class="shot" src="assets/listino-live.webp" alt="Device Proposer public landing page: yellow header, Accedi button, and the line La scelta giusta parte da qui.">
             <img class="shot" src="assets/listino-quiz.webp" alt="Guided sales question asking how much the customer wants to spend, with budget bands from 200 euro upward.">
-            <figcaption>Guided budget question from the project manual. Prices in the manual are demonstration figures.</figcaption>
+            <figcaption>Live public landing page, then a guided budget question from the project manual. Prices in the manual are demonstration figures. Enablement is not warehouse stock.</figcaption>
           </figure>
         </article>
 
@@ -173,11 +175,8 @@
             <p class="role">Role: the operating procedure — what must be checked at opening and closing, and what the report has to retain. There is no live demo. This is not presented as production software.</p>
           </div>
           <figure>
-            <pre class="sample">TEST DATA
-14/12/26 - Fondo apertura: 200.00€, Fondo chiusura: 1050.00€, Esterni: 0.00€, Incasso: 850.00€, Buste: 0.00€.
-Totale fondo: 1050.00€, Totale buste: 0.00€, Totale incasso: 850.00€, Totale esterni: 0.00€.
-Incasso errato: 0.00€.</pre>
-            <figcaption>Synthetic test data from a local run of the published source. Not operational cash figures. Opening float 200, takings 850, counted closing float 1050. The line “Incasso errato: 0.00€” is also the stored result after a later test where the count was 50 euro short, which is one of the documented defects.</figcaption>
+            <img class="shot" src="assets/cash-terminal.webp" alt="Console TEST DATA from GestioneCassa.cpp: opening float 200 euro, takings 850, closing float 1050, stored error 0.00 euro.">
+            <figcaption>Synthetic test data from a local run of the published source. Not operational cash figures. Opening float 200, takings 850, counted closing float 1050. The line “Incasso errato: 0.00€” is also the stored result after a later test where the count was 50 euro short, which is one of the documented defects. There is no live web demo.</figcaption>
           </figure>
         </article>
       </div>
@@ -203,6 +202,10 @@ Incasso errato: 0.00€.</pre>
             </p>
             <p class="role">Role: deciding what should happen in those situations and documenting the behaviour without publishing the live installation. These five files are examples, not the house configuration.</p>
           </div>
+          <figure>
+            <img class="shot" src="assets/home-assistant-examples.svg" alt="Diagram of five sanitized Home Assistant examples: away, return, night with key_holder_active, awning wind threshold 10, and load reduction at 4500 and 3500. Units are not declared.">
+            <figcaption>There is no live dashboard. The diagram lists the five public YAML examples. Entity IDs are placeholders. Numeric thresholds are written as in the files; units are not declared.</figcaption>
+          </figure>
         </article>
       </div>
     </section>
