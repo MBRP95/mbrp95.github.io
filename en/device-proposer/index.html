@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Device Proposer — Sales enablement</title>
+  <meta name="description" content="Guided in-store smartphone recommendation. The repository is ListinoSmartphones.">
+  <link rel="canonical" href="https://mbrp95.github.io/en/device-proposer/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/device-proposer/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/device-proposer/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Device Proposer — Sales enablement">
+  <meta property="og:description" content="Guided in-store smartphone recommendation. The repository is ListinoSmartphones.">
+  <meta property="og:url" content="https://mbrp95.github.io/en/device-proposer/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/listino-quiz.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Device Proposer — Sales enablement">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/en/cv/">Download CV</a>
+        <span class="lang" aria-label="Language">
+          <a href="/en/device-proposer/" data-lang="en" aria-current="true">EN</a>
+          <a href="/it/device-proposer/" data-lang="it" aria-current="false">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">02 · Sales Enablement</p>
+        <h1>Device Proposer</h1>
+        <p class="lede">The name on screen is Device Proposer. The public repository is ListinoSmartphones. A customer answers a short set of questions, or searches directly. The proposal only includes models the store is allowed to sell, with the promotions that store has chosen to show.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/ListinoSmartphones/" rel="noopener noreferrer">Live page</a><a class="button" href="https://github.com/MBRP95/ListinoSmartphones" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>The problem</h2><div class="body"><p>A phone conversation in store fails when it starts from the catalogue instead of the customer. Budget and priorities have to be collected first. At the same time the store cannot offer a model that has not been enabled for that shop, or a promotion that shop has hidden.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>Three roles, one application. Customer: store QR then PIN, guided questions or direct search, then a proposal. Store: turn models on or off for this shop, choose visible promotions, manage QR and PIN — the store does not change general prices. Admin: shops, accounts, catalogue, prices, promotions and which stores may sell a model. Enablement is not warehouse stock.</p></div></section>
+        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Guided questions including budget and specification preferences.</li><li>Direct search when the customer already knows the direction.</li><li>Results limited to models enabled for the selected store.</li><li>Store and admin paths; printable or PDF proposal.</li></ul></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>GitHub Pages serves index.html. Store and admin use Firebase Authentication. Firestore holds profiles, catalogue, store enablement and client sessions. A Firebase function forwards allowed admin calls to a private Cloudflare Worker. Worker source and secrets are not in the public repository.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the sales process and the question flow, chose the catalogue rules, tested the result and coordinated development using AI tools.</p></div></section>
+        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>Customer and staff areas need a PIN or an account; those paths were not exercised from this portfolio. Store “availability” is enablement, not a stock quantity. The public landing page loads.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/listino-live.webp" alt="Public landing page."><figcaption>Public landing page.</figcaption></figure><figure class="half"><img class="shot" src="/assets/listino-quiz.webp" alt="Guided budget question from the project manual. Demonstration prices." loading="lazy"><figcaption>Guided budget question from the project manual. Demonstration prices.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/en/pianificatore-turni/">Previous: Pianificatore Turni</a>
+      <a href="/en/preventivatore-energia/">Next: Preventivatore Energia</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

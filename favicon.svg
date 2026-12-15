@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0c4f44"/>
-  <rect x="7" y="8" width="18" height="2" fill="#f4f1ea"/>
-  <rect x="7" y="15" width="12" height="2" fill="#f4f1ea"/>
-  <rect x="7" y="22" width="18" height="2" fill="#e1b089"/>
+  <rect width="32" height="32" fill="#171717"/>
+  <rect x="6" y="22" width="20" height="3" fill="#D8FF3E"/>
+  <text x="6" y="18" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#F7F7F4">MB</text>
 </svg>

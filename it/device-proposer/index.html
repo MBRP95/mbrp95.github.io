@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Device Proposer — Sales enablement</title>
+  <meta name="description" content="Raccomandazione guidata in negozio. Il repository è ListinoSmartphones.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/device-proposer/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/device-proposer/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/device-proposer/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Device Proposer — Sales enablement">
+  <meta property="og:description" content="Raccomandazione guidata in negozio. Il repository è ListinoSmartphones.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/device-proposer/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/listino-quiz.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Device Proposer — Sales enablement">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/device-proposer/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/device-proposer/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">02 · Sales enablement</p>
+        <h1>Device Proposer</h1>
+        <p class="lede">Il nome a schermo è Device Proposer. Il repository pubblico è ListinoSmartphones. Il cliente risponde a poche domande, oppure cerca direttamente. La proposta include solo i modelli che il negozio è autorizzato a vendere, con le promozioni che quel negozio ha scelto di mostrare.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/ListinoSmartphones/" rel="noopener noreferrer">Pagina live</a><a class="button" href="https://github.com/MBRP95/ListinoSmartphones" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>Una vendita parte male se inizia dal catalogo invece che dal cliente. Budget e priorità vanno raccolti prima. Allo stesso tempo il negozio non può proporre un modello non abilitato per quel punto vendita, né una promozione che ha nascosto.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Tre ruoli, un’applicazione. Cliente: QR del negozio e PIN, domande guidate o ricerca, poi una proposta. Negozio: accende o spegne modelli, sceglie le promo visibili, gestisce QR e PIN — non cambia i prezzi generali. Admin: negozi, account, catalogo, prezzi, promozioni e quali store possono vendere un modello. L’abilitazione non è lo stock di magazzino.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Domande guidate, incluso budget e preferenze sulle specifiche.</li><li>Ricerca diretta se il cliente ha già una direzione.</li><li>Risultati limitati ai modelli abilitati per il negozio selezionato.</li><li>Percorsi store e admin; proposta stampabile o PDF.</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>GitHub Pages serve index.html. Store e admin usano Firebase Authentication. Firestore contiene profili, catalogo, abilitazioni e sessioni cliente. Una function Firebase inoltra le chiamate admin ammesse a un Cloudflare Worker privato. Sorgente e segreti del worker non sono nel repository pubblico.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il processo di vendita e il flusso di domande, scelto le regole di catalogo, testato il risultato e coordinato lo sviluppo con strumenti AI.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Le aree cliente e staff richiedono PIN o account; da questo portfolio non sono state esercitate. La “disponibilità” di negozio è abilitazione, non quantità a magazzino. La landing pubblica si apre.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/listino-live.webp" alt="Landing pubblica."><figcaption>Landing pubblica.</figcaption></figure><figure class="half"><img class="shot" src="/assets/listino-quiz.webp" alt="Domanda di budget dal manuale. Prezzi dimostrativi." loading="lazy"><figcaption>Domanda di budget dal manuale. Prezzi dimostrativi.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/pianificatore-turni/">Precedente: Pianificatore Turni</a>
+      <a href="/it/preventivatore-energia/">Successivo: Preventivatore Energia</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

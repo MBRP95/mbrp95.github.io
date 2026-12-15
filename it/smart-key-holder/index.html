@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Key Holder — IoT e automazione</title>
+  <meta name="description" content="Portachiavi commerciale modificato così che appendere una chiave diventi un ingresso allarme per Home Assistant.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/smart-key-holder/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/smart-key-holder/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/smart-key-holder/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Smart Key Holder — IoT e automazione">
+  <meta property="og:description" content="Portachiavi commerciale modificato così che appendere una chiave diventi un ingresso allarme per Home Assistant.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/smart-key-holder/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/keyholder-wiring.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Smart Key Holder — IoT e automazione">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/smart-key-holder/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/smart-key-holder/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">04 · IoT e automazione</p>
+        <h1>Smart Key Holder</h1>
+        <p class="lede">Appendi la chiave e l’allarme può armarsi. Togli la chiave e può disarmarsi. Non si apre un’app. Il portachiavi non contiene la logica d’allarme.</p>
+        <div class="actions"><a class="button" href="https://github.com/MBRP95/SmartKeyHolder" rel="noopener noreferrer">Repository</a><span class="muted-note">Nessuna demo pubblica.</span></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>In casa c’era già un allarme in Home Assistant. Non tutti volevano usare telefono o cruscotto. L’azione doveva essere fisica, ovvia e arrivare comunque all’automazione esistente.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Un portachiavi a muro commerciale con cassetto e quattro ganci doppi. Ogni gancio è accoppiato a un microswitch a leva a rullo: il peso della chiave chiude un contatto. I quattro contatti condividono un ingresso su uno smart relay a 12 V. Il relay segnala il contatto a Home Assistant, che decide cosa fa l’allarme.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Adattamento meccanico di un prodotto esistente, non un nuovo contenitore.</li><li>Quattro microswitch SPDT a leva a rullo, cablati in parallelo.</li><li>Alimentazione 12 V DC per il relay; I e O inutilizzati nello schema pubblicato.</li><li>Home Assistant possiede la routine d’allarme. L’esempio notte legge key_holder_active.</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>Chiave sul gancio → microswitch chiude → SW verso L (GND) → ingresso smart relay → Home Assistant. Un ingresso condiviso non dice quale gancio si è mosso. Nel repository non sono descritti microcontrollore, modulo radio o PCB custom.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Definizione del problema, adattamento meccanico, scelte di cablaggio e decisione di lasciare la logica d’allarme in Home Assistant.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Un solo ingresso condiviso. In questa versione non ci sono LED di stato né avvisatore. Non c’è demo live né firmware da flashare. Gli esempi Home Assistant collegati sono placeholder sanitizzati, non un export live.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Fotografia del cassetto dal repository."><figcaption>Fotografia del cassetto dal repository.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati." loading="lazy"><figcaption>Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/preventivatore-energia/">Precedente: Preventivatore Energia</a>
+      <a href="/it/home-assistant/">Successivo: Home Assistant</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cash Management System — Console exercise</title>
+  <meta name="description" content="Introductory C++ program for opening, closing, deposits and reports. Not production software.">
+  <link rel="canonical" href="https://mbrp95.github.io/en/cash-management/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/cash-management/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/cash-management/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Cash Management System — Console exercise">
+  <meta property="og:description" content="Introductory C++ program for opening, closing, deposits and reports. Not production software.">
+  <meta property="og:url" content="https://mbrp95.github.io/en/cash-management/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/cash-terminal.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Cash Management System — Console exercise">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/en/cv/">Download CV</a>
+        <span class="lang" aria-label="Language">
+          <a href="/en/cash-management/" data-lang="en" aria-current="true">EN</a>
+          <a href="/it/cash-management/" data-lang="it" aria-current="false">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">06 · Process exercise</p>
+        <h1>Cash Management System</h1>
+        <p class="lede">One program, GestioneCassa.cpp, keeps the ledger in cassa.txt. The menu is opening, closing, deposit, status and quit. Prompts are in Italian.</p>
+        <div class="actions"><a class="button" href="https://github.com/MBRP95/CashManagement-System" rel="noopener noreferrer">Repository</a><span class="muted-note">No public live demo.</span></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>The problem</h2><div class="body"><p>Opening and closing a till is a reconciliation, not only a count. The operator needs yesterday’s float, today’s takings, envelopes and external amounts, and a clear difference when the counted cash does not match. The record has to survive until the next morning.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>Opening refuses if the previous day was not closed, compares the counted float with yesterday’s closing float, and writes cassaBackup.txt first. Closing refuses if the day was not opened. Expected float is opening + takings − envelopes + external amounts. Deposits append versamenti.txt. Closing appends report.txt.</p></div></section>
+        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Opening, closing, deposit and status from a console menu.</li><li>Printed difference when the count does not match, in either direction.</li><li>Text ledger, backup at opening, deposit log and closing report.</li></ul></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>C++17, a single translation unit, iostream and fstream. No network, no database, no user account.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>The useful part is the procedure: what opening must compare, what closing must explain, and which totals the report must keep. The program was written with assistance around that procedure.</p></div></section>
+        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>Verified defects: starting with no cassa.txt did not return; first-time setup can abort on a later read; when a mismatched closing count is accepted, the console message is right but the saved error total stays 0.00. Non-numeric input can abort. One ledger, one till. Not a production-ready business system.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/cash-terminal.webp" alt="Synthetic TEST DATA from a local run. Not operational cash figures."><figcaption>Synthetic TEST DATA from a local run. Not operational cash figures.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/en/home-assistant/">Previous: Home Assistant</a>
+      <a href="/en/pianificatore-turni/">Next: Pianificatore Turni</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

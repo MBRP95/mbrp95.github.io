@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pianificatore Turni — Workforce planning</title>
+  <meta name="description" content="Store planner for shifts, rest days, overtime, Annual Leave and PTO, with Excel reporting.">
+  <link rel="canonical" href="https://mbrp95.github.io/en/pianificatore-turni/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/pianificatore-turni/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/pianificatore-turni/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Pianificatore Turni — Workforce planning">
+  <meta property="og:description" content="Store planner for shifts, rest days, overtime, Annual Leave and PTO, with Excel reporting.">
+  <meta property="og:url" content="https://mbrp95.github.io/en/pianificatore-turni/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/turni-live.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Pianificatore Turni — Workforce planning">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/en/cv/">Download CV</a>
+        <span class="lang" aria-label="Language">
+          <a href="/en/pianificatore-turni/" data-lang="en" aria-current="true">EN</a>
+          <a href="/it/pianificatore-turni/" data-lang="it" aria-current="false">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">01 · Workforce Planning</p>
+        <h1>Pianificatore Turni</h1>
+        <p class="lede">A browser planner that holds the month, the people, and Annual Leave / PTO accounts. It can run from a folder on the computer, or online with a store login. The interface is in Italian because that is the working language of the stores that use it.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/PianificatoreTurni/" rel="noopener noreferrer">Live page</a><a class="button" href="https://github.com/MBRP95/PianificatoreTurni" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>The problem</h2><div class="body"><p>The company did not provide a dedicated tool to calculate and monitor remaining Annual Leave and PTO. Without reliable accrued, used and remaining balances, annual workforce planning was difficult. Shifts, rest days and overtime still had to meet in the same view, and HR still needed an Excel file.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>One planner combines the monthly shift grid with Annual Leave and PTO balances. Offline, the archive stays in a local folder (the documented path is OneDrive). Online, each store signs in; Firebase Authentication checks the password and Firestore keeps that store’s year archive. Excel files are produced on the computer.</p></div></section>
+        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Monthly shift grid: hours, rest, public holidays, Annual Leave, overtime and other absence marks.</li><li>Annual Leave and PTO view, with month-by-month matured, taken and remaining balances.</li><li>Excel export for the month (HR), the year, the annual leave plan and hours worked per day.</li><li>Employee records for the store; offline folder open/save; online admin and store accounts.</li></ul></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Browser login (index.html) and planner (planner/index.html). ExcelJS is vendored. Online path: Firebase Authentication and Cloud Firestore. A store reaches only its own shop. The first admin can be created only while settings/initialized does not exist; that document already exists on the live project. App Check is documented, not enforced.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the requirements and the workflow, chose the functions, tested the result and coordinated development using AI tools.</p></div></section>
+        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>The public copy has no sample shift archives. Password reset for some accounts still needs the Firebase console. App Check is not enforced. Screenshots of named-store rosters are not used on this site; Demo Store images are synthetic.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/turni-live.webp" alt="Public login. No live roster is shown."><figcaption>Public login. No live roster is shown.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-schedule.png" alt="Demo Store shift grid with fictional names." loading="lazy"><figcaption>Demo Store shift grid with fictional names.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-leave.png" alt="Demo Store Annual Leave and PTO balances, fictional names." loading="lazy"><figcaption>Demo Store Annual Leave and PTO balances, fictional names.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-architecture.svg" alt="Login, planner, local folder, Firebase Authentication and Firestore." loading="lazy"><figcaption>Login, planner, local folder, Firebase Authentication and Firestore.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/en/cash-management/">Previous: Cash Management System</a>
+      <a href="/en/device-proposer/">Next: Device Proposer</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

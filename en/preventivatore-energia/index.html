@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preventivatore Energia — Commercial tools</title>
+  <meta name="description" content="Quotation tool for electricity and gas, with customer and Shop Assistant paths.">
+  <link rel="canonical" href="https://mbrp95.github.io/en/preventivatore-energia/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/preventivatore-energia/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/preventivatore-energia/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Preventivatore Energia — Commercial tools">
+  <meta property="og:description" content="Quotation tool for electricity and gas, with customer and Shop Assistant paths.">
+  <meta property="og:url" content="https://mbrp95.github.io/en/preventivatore-energia/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/preventivatore-live.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Preventivatore Energia — Commercial tools">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/en/cv/">Download CV</a>
+        <span class="lang" aria-label="Language">
+          <a href="/en/preventivatore-energia/" data-lang="en" aria-current="true">EN</a>
+          <a href="/it/preventivatore-energia/" data-lang="it" aria-current="false">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">03 · Commercial Tools</p>
+        <h1>Preventivatore Energia</h1>
+        <p class="lede">The same application has two doors: Cliente, to look at offers that fit, and Shop Assistant, to build the quotation, keep it in a folder and export a PDF. The interface is in Italian.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/Preventivatore/" rel="noopener noreferrer">Live page</a><a class="button" href="https://github.com/MBRP95/Preventivatore" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>The problem</h2><div class="body"><p>An energy offer is not a single price. The person in the store has to start from consumption and current spend, decide whether electricity, gas or both belong in the quote, apply the promotion that is actually on the list, and leave with a document.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>Customer and consultant details, then electricity, gas, or both. Offer comparison includes Fix, Flex and Flat variants shown in the interface. Preview before saving. Local archive in a folder on the computer. PDF generation. A price-list editor is separate from the individual quote. On GitHub Pages the shop-assistant path uses Firebase Authentication.</p></div></section>
+        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Cliente and Shop Assistant entry.</li><li>Electricity, gas, or both; Fix, Flex and Flat variants in the interface.</li><li>Preview, local archive and PDF.</li><li>Price-list editor (modifica_listini.html).</li></ul></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>HTML, CSS and JavaScript, a bundled PDF library, Firebase Authentication and Firestore, a Cloudflare Worker for protected admin actions. Worker secrets are environment values, not files in the repository.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>The work is the commercial analysis: which questions the quote must ask, which promotions can be combined, and what the customer must receive on paper. Development was coordinated with AI assistance and checked against that workflow.</p></div></section>
+        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>The public entry page loads. The signed-in quotation flow was not re-tested from this portfolio, because that requires store credentials. The public /api/public-index path currently returns HTTP 404; this site does not claim that every API works. No quotation screenshot is shown, because a real quote would contain customer data.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/preventivatore-live.webp" alt="Public entry page. No customer quotation is shown."><figcaption>Public entry page. No customer quotation is shown.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/en/device-proposer/">Previous: Device Proposer</a>
+      <a href="/en/smart-key-holder/">Next: Smart Key Holder</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

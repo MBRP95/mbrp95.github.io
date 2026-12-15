@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cash Management System — Esercizio da console</title>
+  <meta name="description" content="Programma C++ introduttivo per apertura, chiusura, versamenti e report. Non è software di produzione.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/cash-management/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/cash-management/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/cash-management/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Cash Management System — Esercizio da console">
+  <meta property="og:description" content="Programma C++ introduttivo per apertura, chiusura, versamenti e report. Non è software di produzione.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/cash-management/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/cash-terminal.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Cash Management System — Esercizio da console">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/cash-management/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/cash-management/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">06 · Esercizio di processo</p>
+        <h1>Cash Management System</h1>
+        <p class="lede">Un programma, GestioneCassa.cpp, tiene il libro in cassa.txt. Il menu è apertura, chiusura, versamento, stato e fine. I prompt sono in italiano.</p>
+        <div class="actions"><a class="button" href="https://github.com/MBRP95/CashManagement-System" rel="noopener noreferrer">Repository</a><span class="muted-note">Nessuna demo pubblica.</span></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>Aprire e chiudere la cassa è una riconciliazione, non solo un conteggio. Serve il fondo di ieri, l’incasso di oggi, buste e esterni, e una differenza chiara se il contato non torna. Il record deve sopravvivere fino al mattino dopo.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>L’apertura rifiuta se il giorno prima non è chiuso, confronta il fondo contato con la chiusura di ieri e scrive prima cassaBackup.txt. La chiusura rifiuta se il giorno non è aperto. Il fondo atteso è apertura + incasso − buste + esterni. I versamenti appendono versamenti.txt. La chiusura appende report.txt.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Apertura, chiusura, versamento e stato da menu a console.</li><li>Differenza stampata se il contato non coincide, in entrambe le direzioni.</li><li>Libro di testo, backup in apertura, log versamenti e report di chiusura.</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>C++17, una sola unità di traduzione, iostream e fstream. Niente rete, database o account.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>La parte utile è la procedura: cosa deve confrontare l’apertura, cosa deve spiegare la chiusura e quali totali deve tenere il report. Il programma è stato scritto con assistenza intorno a quella procedura.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Difetti verificati: senza cassa.txt l’avvio non torna; il primo setup può abortire in una lettura successiva; se si accetta un contato diverso, il messaggio a console è giusto ma il totale errore salvato resta 0,00. Input non numerico può abortire. Un libro, una cassa. Non è un sistema aziendale production-ready.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/cash-terminal.webp" alt="TEST DATA sintetici da un’esecuzione locale. Non sono cifre operative."><figcaption>TEST DATA sintetici da un’esecuzione locale. Non sono cifre operative.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/home-assistant/">Precedente: Home Assistant</a>
+      <a href="/it/pianificatore-turni/">Successivo: Pianificatore Turni</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

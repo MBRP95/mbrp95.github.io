@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preventivatore Energia — Strumenti commerciali</title>
+  <meta name="description" content="Strumento di preventivo luce e gas, con percorsi cliente e Shop Assistant.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/preventivatore-energia/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/preventivatore-energia/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/preventivatore-energia/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Preventivatore Energia — Strumenti commerciali">
+  <meta property="og:description" content="Strumento di preventivo luce e gas, con percorsi cliente e Shop Assistant.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/preventivatore-energia/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/preventivatore-live.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Preventivatore Energia — Strumenti commerciali">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/preventivatore-energia/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/preventivatore-energia/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">03 · Strumenti commerciali</p>
+        <h1>Preventivatore Energia</h1>
+        <p class="lede">La stessa applicazione ha due ingressi: Cliente, per vedere le offerte che stanno, e Shop Assistant, per costruire il preventivo, tenerlo in una cartella ed esportare un PDF. L’interfaccia è in italiano.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/Preventivatore/" rel="noopener noreferrer">Pagina live</a><a class="button" href="https://github.com/MBRP95/Preventivatore" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>Un’offerta energia non è un solo prezzo. In negozio si parte da consumi e spesa attuale, si decide se luce, gas o entrambi stanno nel preventivo, si applica la promozione davvero in listino e si esce con un documento.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Dati cliente e consulente, poi luce, gas o entrambi. Il confronto include varianti Fix, Flex e Flat mostrate in interfaccia. Anteprima prima del salvataggio. Archivio locale in una cartella. Generazione PDF. L’editor listini è separato dal singolo preventivo. Su GitHub Pages il percorso Shop Assistant usa Firebase Authentication.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Ingresso Cliente e Shop Assistant.</li><li>Luce, gas o entrambi; varianti Fix, Flex e Flat in interfaccia.</li><li>Anteprima, archivio locale e PDF.</li><li>Editor listini (modifica_listini.html).</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>HTML, CSS e JavaScript, libreria PDF inclusa, Firebase Authentication e Firestore, Cloudflare Worker per azioni admin protette. I segreti del worker sono variabili d’ambiente, non file nel repository.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Il lavoro è l’analisi commerciale: quali domande deve fare il preventivo, quali promozioni si possono combinare e cosa il cliente deve ricevere su carta. Lo sviluppo è stato coordinato con AI e verificato su quel flusso.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>La pagina di ingresso pubblica si apre. Il flusso di preventivo autenticato non è stato ri-testato da questo portfolio, perché servono credenziali di negozio. Il percorso pubblico /api/public-index risponde HTTP 404; questo sito non afferma che tutte le API funzionino. Non è mostrato uno screenshot di preventivo, perché un preventivo reale conterrebbe dati cliente.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/preventivatore-live.webp" alt="Pagina di ingresso pubblica. Nessun preventivo cliente."><figcaption>Pagina di ingresso pubblica. Nessun preventivo cliente.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/device-proposer/">Precedente: Device Proposer</a>
+      <a href="/it/smart-key-holder/">Successivo: Smart Key Holder</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

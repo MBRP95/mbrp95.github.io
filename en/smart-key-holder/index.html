@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Key Holder — IoT and automation</title>
+  <meta name="description" content="A commercial key holder modified so hanging a key becomes a Home Assistant alarm input.">
+  <link rel="canonical" href="https://mbrp95.github.io/en/smart-key-holder/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/smart-key-holder/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/smart-key-holder/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Smart Key Holder — IoT and automation">
+  <meta property="og:description" content="A commercial key holder modified so hanging a key becomes a Home Assistant alarm input.">
+  <meta property="og:url" content="https://mbrp95.github.io/en/smart-key-holder/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/keyholder-wiring.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Smart Key Holder — IoT and automation">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/en/cv/">Download CV</a>
+        <span class="lang" aria-label="Language">
+          <a href="/en/smart-key-holder/" data-lang="en" aria-current="true">EN</a>
+          <a href="/it/smart-key-holder/" data-lang="it" aria-current="false">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">04 · IoT &amp; Automation</p>
+        <h1>Smart Key Holder</h1>
+        <p class="lede">Hang the key, and the alarm can arm. Take the key, and the alarm can disarm. The person does not open an app. The key holder does not contain the alarm logic.</p>
+        <div class="actions"><a class="button" href="https://github.com/MBRP95/SmartKeyHolder" rel="noopener noreferrer">Repository</a><span class="muted-note">No public live demo.</span></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>The problem</h2><div class="body"><p>The house already had an alarm in Home Assistant. Not everyone wanted to use a phone or a dashboard. The action had to be physical, obvious and still reach the existing automation.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>A commercial wall key holder with a drawer and four double hooks. Each hook is coupled to a roller-lever microswitch so the weight of a key closes a contact. The four contacts share one input on a 12 V smart relay. The relay reports the contact to Home Assistant, which decides what the alarm does.</p></div></section>
+        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Mechanical adaptation of an existing product, not a new enclosure.</li><li>Four SPDT roller-lever microswitches, wired in parallel.</li><li>12 V DC supply for the relay; I and O unused in the published diagram.</li><li>Home Assistant owns the alarm routine. The night example reads key_holder_active.</li></ul></div></section>
+        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Key on hook → microswitch closes → SW to L (GND) → smart relay input → Home Assistant. One shared input cannot tell which hook moved. No microcontroller, radio module or custom PCB is described in the repository.</p></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>Problem definition, mechanical adaptation, wiring decisions and the choice to keep the alarm logic in Home Assistant.</p></div></section>
+        <section class="block"><h2>Limitations and current status</h2><div class="body"><p>One shared input. No status LED or sounder in this version. There is no live demo and no firmware to flash. Related Home Assistant examples are sanitised placeholders, not a live export.</p></div></section>
+        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Repository photograph of the drawer."><figcaption>Repository photograph of the drawer.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused." loading="lazy"><figcaption>Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/en/preventivatore-energia/">Previous: Preventivatore Energia</a>
+      <a href="/en/home-assistant/">Next: Home Assistant</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Personal projects and public repositories.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

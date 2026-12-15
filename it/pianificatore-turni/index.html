@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pianificatore Turni — Pianificazione del personale</title>
+  <meta name="description" content="Pianificatore di negozio per turni, riposi, straordinari, ferie e PAR, con export Excel.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/pianificatore-turni/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/pianificatore-turni/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/pianificatore-turni/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Pianificatore Turni — Pianificazione del personale">
+  <meta property="og:description" content="Pianificatore di negozio per turni, riposi, straordinari, ferie e PAR, con export Excel.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/pianificatore-turni/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/turni-live.webp">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Pianificatore Turni — Pianificazione del personale">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/pianificatore-turni/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/pianificatore-turni/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">01 · Pianificazione del personale</p>
+        <h1>Pianificatore Turni</h1>
+        <p class="lede">Un pianificatore nel browser che tiene il mese, le persone e i conti ferie / PAR. Può lavorare da una cartella sul computer oppure online con un login di negozio. L’interfaccia è in italiano, lingua di lavoro dei punti vendita.</p>
+        <div class="actions"><a class="button" href="https://mbrp95.github.io/PianificatoreTurni/" rel="noopener noreferrer">Pagina live</a><a class="button" href="https://github.com/MBRP95/PianificatoreTurni" rel="noopener noreferrer">Repository</a></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>L’azienda non metteva a disposizione uno strumento dedicato per calcolare e monitorare i residui di ferie e PAR. Senza saldi affidabili di maturato, goduto e residuo, la pianificazione annuale era difficile. Turni, riposi e straordinari dovevano comunque stare nella stessa vista, e l’HR aveva bisogno di un file Excel.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Un solo pianificatore unisce la griglia mensile dei turni ai saldi ferie e PAR. Offline l’archivio resta in una cartella locale (il percorso documentato è OneDrive). Online ogni negozio accede: Firebase Authentication verifica la password e Firestore conserva l’archivio dell’anno. I file Excel si producono sul computer.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Griglia mensile: ore, riposo, festivi, ferie, straordinari e altre assenze.</li><li>Vista ferie e PAR, con saldi mese per mese di maturato, goduto e residuo.</li><li>Export Excel del mese (HR), dell’anno, del piano ferie e delle ore per giorno.</li><li>Anagrafica, apertura/salvataggio cartella offline, account admin e negozio online.</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>Login nel browser (index.html) e planner (planner/index.html). ExcelJS è incluso. Percorso online: Firebase Authentication e Cloud Firestore. Un negozio raggiunge solo il proprio shop. Il primo admin si crea solo se settings/initialized non esiste; sul progetto live il documento c’è già. App Check è documentato, non enforced.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito i requisiti e il flusso, scelto le funzioni, testato il risultato e coordinato lo sviluppo con strumenti AI.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>La copia pubblica non include archivi di esempio. Il reset password di alcuni account richiede ancora la console Firebase. App Check non è enforced. Questo sito non usa catture di roster di negozio nominato; le immagini Demo Store sono sintetiche.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/turni-live.webp" alt="Login pubblico. Nessun tabellone reale."><figcaption>Login pubblico. Nessun tabellone reale.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-schedule.png" alt="Griglia turni Demo Store con nomi fittizi." loading="lazy"><figcaption>Griglia turni Demo Store con nomi fittizi.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-leave.png" alt="Saldi ferie e PAR Demo Store, nomi fittizi." loading="lazy"><figcaption>Saldi ferie e PAR Demo Store, nomi fittizi.</figcaption></figure><figure class="half"><img class="shot" src="/assets/turni-architecture.svg" alt="Login, planner, cartella locale, Firebase Authentication e Firestore." loading="lazy"><figcaption>Login, planner, cartella locale, Firebase Authentication e Firestore.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/cash-management/">Precedente: Cash Management System</a>
+      <a href="/it/device-proposer/">Successivo: Device Proposer</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>

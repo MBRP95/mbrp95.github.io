@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Assistant — Esempi sanitizzati</title>
+  <meta name="description" content="Cinque automazioni da un’installazione personale, riscritte con entity ID generici.">
+  <link rel="canonical" href="https://mbrp95.github.io/it/home-assistant/">
+  <link rel="alternate" hreflang="it" href="https://mbrp95.github.io/it/home-assistant/">
+  <link rel="alternate" hreflang="en" href="https://mbrp95.github.io/en/home-assistant/">
+  <link rel="alternate" hreflang="x-default" href="https://mbrp95.github.io/">
+  <meta property="og:title" content="Home Assistant — Esempi sanitizzati">
+  <meta property="og:description" content="Cinque automazioni da un’installazione personale, riscritte con entity ID generici.">
+  <meta property="og:url" content="https://mbrp95.github.io/it/home-assistant/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://mbrp95.github.io/assets/home-assistant-examples.svg">
+  <meta name="theme-color" content="#F7F7F4">
+  <meta property="og:site_name" content="Maria Beatriz Ragucci Polato">
+  <meta property="og:image:alt" content="Home Assistant — Esempi sanitizzati">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/js/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/it/">MBRP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Principale">
+        <a href="/it/#work">Lavori</a>
+        <a href="/it/#about">Profilo</a>
+        <a href="/it/#contact">Contatti</a>
+        <a href="/it/cv/">Scarica CV</a>
+        <span class="lang" aria-label="Lingua">
+          <a href="/en/home-assistant/" data-lang="en" aria-current="false">EN</a>
+          <a href="/it/home-assistant/" data-lang="it" aria-current="true">IT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="cat">05 · Automazione domestica</p>
+        <h1>Home Assistant</h1>
+        <p class="lede">I file tengono il comportamento e sostituiscono gli identificatori. Sono esempi da portfolio. Non sono un backup e non girano se incollati in un altro Home Assistant senza nuovi entity ID.</p>
+        <div class="actions"><a class="button" href="https://github.com/MBRP95/Home-Assistant" rel="noopener noreferrer">Repository</a><span class="muted-note">Nessuna demo pubblica.</span></div>
+      </div>
+    </header>
+    <article class="blocks">
+      <div class="wrap">
+        <section class="block"><h2>Il problema</h2><div class="body"><p>Una casa con allarme, tapparelle, luci e un limite di potenza ha bisogno di routine che seguano come si esce, si rientra e si dorme. Pubblicare la configurazione live pubblicherebbe anche nomi reali dei dispositivi e dettagli d’allarme.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Cinque file YAML con entità segnaposto: away, rientro, modalità notte (legge key_holder_active), protezione tenda dal vento e riduzione dei carichi.</p></div></section>
+        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Away: allarme armed away, clima e luci off, tapparelle chiuse.</li><li>Rientro: disarmo, luce, tapparella, sblocco. Il codice allarme non è nel file.</li><li>Notte: luce soggiorno spenta da cinque minuti, key_holder_active on, 20:00–06:00.</li><li>Tenda da sensor.wind_speed (soglia 10, unità non dichiarata); carichi da sensor.house_power (4500 / 3500, unità non dichiarata).</li></ul></div></section>
+        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>Solo YAML di automazione Home Assistant. Nessun custom component e nessuna versione fissata. Portachiavi fisico → smart relay → ingresso Home Assistant è documentato nel progetto Smart Key Holder.</p></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Decidere cosa deve succedere quando la casa è vuota, addormentata o sopra il limite di potenza, e documentarlo senza pubblicare l’installazione live.</p></div></section>
+        <section class="block"><h2>Limiti e stato attuale</h2><div class="body"><p>Non è un export live completo. Non è pronto da importare. Le soglie numeriche sono i valori nei file; le unità non sono dichiarate. Se ogni dispositivo della casa reale segue la sequenza non è ri-testato da questi file.</p></div></section>
+        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/home-assistant-examples.svg" alt="Cinque esempi YAML pubblici. Entity ID segnaposto. Le unità delle soglie numeriche non sono dichiarate."><figcaption>Cinque esempi YAML pubblici. Entity ID segnaposto. Le unità delle soglie numeriche non sono dichiarate.</figcaption></figure></div></div></section>
+      </div>
+    </article>
+    <nav class="wrap pager">
+      <a href="/it/smart-key-holder/">Precedente: Smart Key Holder</a>
+      <a href="/it/cash-management/">Successivo: Cash Management System</a>
+    </nav>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Maria Beatriz Ragucci Polato. Progetti personali e repository pubblici.</p>
+      <p>MBRP</p>
+    </div>
+  </footer>
+</body>
+</html>
