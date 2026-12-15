@@ -1,0 +1,139 @@
+BOZZA TESTI — portfolio Maria Beatriz Ragucci Polato
+Pagina pubblica solo per far leggere i testi a ChatGPT.
+Non è il sito live. Non inventare fatti.
+
+==================================================
+COSA CHIEDO
+==================================================
+Riscrivi i testi del portfolio in italiano naturale, chiaro, professionale.
+Poi la versione inglese, allo stesso livello (non una traduzione letterale goffa).
+
+Obiettivo: candidatura a Inside Sales Engineer, Endress+Hauser, Rubiera:
+https://careers.endress.com/Italy/job/Rubiera-Inside-Sales-Engineer-Rubiera-42048/1430067233/
+
+Il ruolo legge richieste di clienti e venditori esterni, propone la soluzione tecnica e commerciale giusta, prepara offerte, usa Salesforce, inglese B2.
+
+Tono: concreta, da negozio + studentessa di ingegneria. Non da copywriter. Non da sviluppatrice in cerca di un lavoro tech. Non da corporate vuoto.
+
+==================================================
+FATTI DA NON CAMBIARE
+==================================================
+- Nome: Maria Beatriz Ragucci Polato
+- Studentessa di Ingegneria Informatica al Politecnico di Milano (sempre “studentessa”, non laureata)
+- Shop Assistant / Store Specialist presso Fastweb + Vodafone dal 2017
+- Vendita consulenziale, relazione con il cliente, supporto tecnico su prodotti e servizi di telecomunicazione
+- Salesforce ogni giorno per il processo cliente e commerciale
+- Reporting Excel su quattro punti vendita: KPI, vendite, tabelle pivot
+- I quattro progetti sono personali
+- Non dire che i progetti sono commissionati, adottati o usati da Fastweb o Vodafone
+- Non inventare SAP, LinkedIn, email, telefono
+- GitHub pubblico: https://github.com/MBRP95
+- Non inventare anni di laurea, voti, certificazioni, lingue CEFR se non scritti qui
+
+Progetti personali (ordine attuale):
+1. Device Proposer — raccomandazione guidata di smartphone in base all’esigenza del cliente e alle offerte abilitate per il negozio
+2. Preventivatore Energia — preventivo luce e gas con PDF per uso in negozio
+3. Pianificatore Turni — turni, riposi, straordinari, ferie e PAR, export Excel, nel browser
+4. Smart Key Holder — portachiavi fisico con microswitch, smart relay e Home Assistant: appendi la chiave per armare
+
+==================================================
+TESTI ATTUALI — ITALIANO
+==================================================
+
+Kicker: Commercio × Ingegneria × Digitale
+
+Titolo: Trasformare esigenze reali in soluzioni pratiche.
+
+Intro: Sono studentessa di Ingegneria Informatica al Politecnico di Milano. Dal 2017 lavoro in negozio: ascolto il cliente, interpreto l’esigenza e propongo la soluzione più adatta. Quando un processo si interrompe, costruisco strumenti digitali utili, anche con l’aiuto dell’AI.
+
+Fatti:
+- 2017 — Fastweb + Vodafone, in negozio
+- PoliMi — Studentessa di Ingegneria Informatica
+
+Lavori: Quattro progetti personali.
+
+01 Vendita consulenziale — Device Proposer
+Ascolto l’esigenza del cliente e propongo lo smartphone giusto, dentro le offerte realmente abilitate per il negozio.
+
+02 Offerte tecnico-commerciali — Preventivatore Energia
+Elaboro un preventivo luce e gas e lo consegno in PDF: vincoli, offerta, documento pronto da usare in negozio.
+
+03 Pianificazione del personale — Pianificatore Turni
+Un pianificatore nel browser per turni, riposi, straordinari, ferie e PAR, con export Excel.
+
+04 IoT e automazione — Smart Key Holder
+Un portachiavi fisico integrato con uno smart relay e Home Assistant: appendi la chiave per armare.
+
+Percorso: Dal 2017 in negozio, e in parallelo studentessa di Ingegneria Informatica al Politecnico di Milano.
+
+Ruolo: Shop Assistant / Store Specialist presso Fastweb + Vodafone. Vendita consulenziale, relazione con il cliente e supporto tecnico su prodotti e servizi di telecomunicazione.
+
+Operatività: Uso Salesforce ogni giorno per il processo cliente e commerciale. Reporting Excel su quattro punti vendita: KPI, vendite, tabelle pivot. I progetti di questo portfolio sono personali.
+
+Formazione: Studentessa di Ingegneria Informatica al Politecnico di Milano. Da lì arriva il modo di vedere dove un processo si interrompe, e cosa deve fare uno strumento.
+
+Metodo: Dal problema che vedo in negozio allo strumento che un collega può usare.
+
+01 Osservare — In negozio capisco chi deve agire, cosa deve vedere in quel momento, e cosa non può perdersi.
+02 Mettere i paletti — Scrivo requisiti, permessi ed eccezioni: cosa lo strumento deve fare, e cosa deve bloccare.
+03 Disegnare — Prima del codice, il percorso completo: flusso, casi limite, e uso anche senza rete.
+04 Costruire — Sviluppo con l’aiuto dell’AI, ma la regola commerciale resta visibile: si può controllare, non è nascosta.
+05 Consegnare — Provo lo strumento, dichiaro i limiti, e lascio istruzioni che un collega in negozio può seguire.
+
+Chiusura: Leggere l’esigenza. Proporre la soluzione.
+Nota contatti: GitHub è il profilo pubblico. LinkedIn e email non sono pubblicati lì.
+
+==================================================
+TESTI ATTUALI — ENGLISH
+==================================================
+
+Kicker: Commerce × Engineering × Digital
+
+Title: Turning real needs into practical solutions.
+
+Intro: I am a Computer Engineering student at Politecnico di Milano. I have worked in-store since 2017: I listen to the customer, read the need, and propose the right solution. When a process breaks, I build useful digital tools, including with AI assistance.
+
+Facts:
+- 2017 — Fastweb + Vodafone, in-store
+- PoliMi — Computer Engineering student
+
+Work: Four personal projects.
+
+01 Consultative selling — Device Proposer
+I listen to the customer’s need and recommend the right smartphone, within the offers actually enabled for that store.
+
+02 Technical-commercial offers — Preventivatore Energia
+I prepare an electricity and gas quotation and deliver it as a PDF: constraints, offer, a document ready to use in-store.
+
+03 Workforce planning — Pianificatore Turni
+A browser planner for shifts, rest days, overtime, annual leave and PTO, with Excel export.
+
+04 IoT and automation — Smart Key Holder
+A physical key holder wired to a smart relay and Home Assistant: hang the key to arm.
+
+Background: In-store since 2017, and in parallel a Computer Engineering student at Politecnico di Milano.
+
+Role: Shop Assistant / Store Specialist at Fastweb + Vodafone. Consultative selling, customer relationship, and technical support on telecom products and services.
+
+Day to day: I use Salesforce every day for the customer and commercial process. Excel reporting across four stores: KPIs, sales, pivot tables. The projects on this site are personal.
+
+Education: Computer Engineering student at Politecnico di Milano. That is where I learned to see where a process breaks, and what a tool must do.
+
+Method: From a problem I see in-store to a tool a colleague can actually use.
+
+01 Observe — In-store I work out who has to act, what they need to see at that moment, and what must not be lost.
+02 Set the rules — I write requirements, permissions and exceptions: what the tool must do, and what it must block.
+03 Design — Before any code, the full path: flow, edge cases, and use even without a network.
+04 Build — I build with AI assistance, but the commercial rule stays visible: it can be checked, it is not hidden.
+05 Hand over — I test the tool, state its limits, and leave instructions a colleague in-store can follow.
+
+Close: Read the need. Propose the solution.
+Contact note: GitHub is the public profile. LinkedIn and email are not published there.
+
+==================================================
+OUTPUT RICHIESTO
+==================================================
+1) Giudizio breve: cosa suona falso, ripetuto o goffo.
+2) Testi italiani riscritti, sezione per sezione, pronti da mettere sul sito.
+3) Testi inglesi riscritti, sezione per sezione.
+4) Non aggiungere sezioni nuove. Non cambiare i fatti.
