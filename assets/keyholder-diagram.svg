@@ -1,162 +1,227 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
-  <title id="title">Smart Key Holder — Electrical Diagram</title>
-  <desc id="desc">Four SPDT microswitches share one key-presence input. LED strip between the last COM and GND, powered when no key is hanging. Separate intercom input on a second relay.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 933" width="1400" height="933" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Key Holder – Electrical Diagram</title>
+  <desc id="desc">Adapted from the original SmartRelay diagram. Four microswitches share Relay 1. LED strip between the last COM and GND, on when no key is hanging. Separate intercom input on Relay 2. Wires stay left of the notes and terminal legend.</desc>
   <style>
-    .t { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .title { font-size: 28px; font-weight: 800; fill: #173B63; }
-    .sub { font-size: 14px; fill: #657384; }
-    .h { font-size: 14px; font-weight: 700; fill: #173B63; }
-    .s { font-size: 12px; fill: #202B38; }
-    .m { font-size: 11px; fill: #657384; }
-    .box { fill: #fff; stroke: #DCE4EC; stroke-width: 1.6; }
-    .ledbox { fill: #FDECEC; stroke: #C0392B; stroke-width: 1.6; }
-    .habox { fill: #173B63; }
-    .note { fill: #F3F6F9; stroke: #DCE4EC; stroke-width: 1.5; }
-    .dot-red { fill: #C0392B; }
-    .dot-blk { fill: #202B38; }
-    .dot-blu { fill: #2468A2; }
-    .dot-org { fill: #C56B12; }
-    .w { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-    .red { stroke: #C0392B; }
-    .blk { stroke: #202B38; }
-    .blu { stroke: #2468A2; }
-    .org { stroke: #C56B12; }
+    .t { font-family: Arial, Helvetica, sans-serif; }
   </style>
-  <rect width="1280" height="760" fill="#ffffff"/>
-  <text class="t title" x="40" y="48">Smart Key Holder — Electrical Diagram</text>
-  <text class="t sub" x="40" y="72">12 V DC · key presence · LED · separate intercom input</text>
 
-  <!-- Power -->
-  <rect class="box" x="40" y="100" width="200" height="96" rx="8"/>
-  <text class="t h" x="56" y="128">12 V DC Power Supply</text>
-  <circle class="dot-red" cx="220" cy="148" r="6"/>
-  <text class="t s" x="56" y="154">+12 V</text>
-  <circle class="dot-blk" cx="220" cy="176" r="6"/>
-  <text class="t s" x="56" y="182">GND</text>
+  <rect width="1400" height="933" fill="#ffffff"/>
 
-  <!-- Relay 1 -->
-  <rect class="box" x="300" y="100" width="280" height="96" rx="8"/>
-  <text class="t h" x="316" y="124">Relay 1 — keys</text>
-  <text class="t m" x="316" y="142">Shared key-presence input</text>
-  <circle class="dot-red" cx="332" cy="172" r="6"/>
-  <text class="t m" x="344" y="176">+12V</text>
-  <circle class="dot-blk" cx="420" cy="172" r="6"/>
-  <text class="t m" x="432" y="176">L / GND</text>
-  <circle class="dot-blu" cx="530" cy="172" r="6"/>
-  <text class="t m" x="542" y="176">SW</text>
+  <!-- Title -->
+  <text class="t" x="40" y="48" font-size="32" font-weight="700" fill="#173B63">Smart Key Holder – Electrical Diagram</text>
+  <text class="t" x="40" y="74" font-size="16" fill="#3D7AB5">4 microswitches · LED · separate intercom input (12 V DC)</text>
 
-  <!-- Relay 2 -->
-  <rect class="box" x="620" y="100" width="280" height="96" rx="8"/>
-  <text class="t h" x="636" y="124">Relay 2 — intercom</text>
-  <text class="t m" x="636" y="142">Separate input, not the hooks</text>
-  <circle class="dot-red" cx="652" cy="172" r="6"/>
-  <text class="t m" x="664" y="176">+12V</text>
-  <circle class="dot-blk" cx="740" cy="172" r="6"/>
-  <text class="t m" x="752" y="176">L / GND</text>
-  <circle class="dot-org" cx="850" cy="172" r="6"/>
-  <text class="t m" x="862" y="176">SW</text>
+  <!-- 12 V DC Power Supply -->
+  <rect x="40" y="108" width="220" height="96" rx="10" fill="#F7F9FB" stroke="#2C3E50" stroke-width="2"/>
+  <text class="t" x="52" y="132" font-size="14" font-weight="700" fill="#1A2A3A">12 V DC Power Supply</text>
+  <circle cx="248" cy="150" r="6.5" fill="#C0392B"/>
+  <text class="t" x="188" y="155" font-size="12" font-weight="700" fill="#C0392B">+12 V</text>
+  <circle cx="248" cy="180" r="6.5" fill="#1A2A3A"/>
+  <text class="t" x="204" y="185" font-size="12" font-weight="700" fill="#1A2A3A">GND</text>
 
-  <!-- HA -->
-  <rect class="habox" x="940" y="100" width="300" height="96" rx="8"/>
-  <text class="t" x="960" y="136" fill="#fff" font-size="15" font-weight="700">Home Assistant</text>
-  <text class="t" x="960" y="158" fill="#DCE4EC" font-size="12">Alarm automations</text>
-  <text class="t" x="960" y="178" fill="#DCE4EC" font-size="12">Phone notification (intercom)</text>
+  <!-- SmartRelay 1 -->
+  <rect x="310" y="100" width="268" height="118" rx="14" fill="#EEF1F4" stroke="#2C3E50" stroke-width="2"/>
+  <text class="t" x="444" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#1A2A3A">SmartRelay 1</text>
+  <text class="t" x="444" y="142" text-anchor="middle" font-size="11" fill="#5D6D7E">(keys · 12 V DC relay module)</text>
+  <!-- terminals -->
+  <circle cx="348" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="348" cy="172" r="6" fill="#C0392B"/>
+  <text class="t" x="348" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">+12V</text>
+  <circle cx="398" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="398" cy="172" r="6" fill="#1A2A3A"/>
+  <text class="t" x="398" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">L</text>
+  <circle cx="448" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="448" cy="172" r="6" fill="#2471A3"/>
+  <text class="t" x="448" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">SW</text>
+  <circle cx="498" cy="172" r="13" fill="#fff" stroke="#AAB4BE" stroke-width="1.6"/>
+  <circle cx="498" cy="172" r="5" fill="#D5DCE3"/>
+  <text class="t" x="498" y="202" text-anchor="middle" font-size="11" fill="#7B8A99">I</text>
+  <circle cx="548" cy="172" r="13" fill="#fff" stroke="#AAB4BE" stroke-width="1.6"/>
+  <circle cx="548" cy="172" r="5" fill="#D5DCE3"/>
+  <text class="t" x="548" y="202" text-anchor="middle" font-size="11" fill="#7B8A99">O</text>
+  <line x1="498" y1="218" x2="498" y2="232" stroke="#AAB4BE" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="548" y1="218" x2="548" y2="232" stroke="#AAB4BE" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <text class="t" x="523" y="248" text-anchor="middle" font-size="10" fill="#7B8A99">Not used</text>
 
-  <!-- Power wires -->
-  <path class="w red" d="M220 148 H332 V172"/>
-  <path class="w red" d="M332 172 V88 H652 V172"/>
-  <path class="w blk" d="M220 176 H420 V172"/>
-  <path class="w blk" d="M420 172 V214 H740 V172"/>
+  <!-- SmartRelay 2 -->
+  <rect x="604" y="100" width="268" height="118" rx="14" fill="#EEF1F4" stroke="#2C3E50" stroke-width="2"/>
+  <text class="t" x="738" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#1A2A3A">SmartRelay 2</text>
+  <text class="t" x="738" y="142" text-anchor="middle" font-size="11" fill="#5D6D7E">(intercom · separate input)</text>
+  <circle cx="642" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="642" cy="172" r="6" fill="#C0392B"/>
+  <text class="t" x="642" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">+12V</text>
+  <circle cx="692" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="692" cy="172" r="6" fill="#1A2A3A"/>
+  <text class="t" x="692" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">L</text>
+  <circle cx="742" cy="172" r="13" fill="#fff" stroke="#2C3E50" stroke-width="1.6"/>
+  <circle cx="742" cy="172" r="6" fill="#C56B12"/>
+  <text class="t" x="742" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#1A2A3A">SW</text>
+  <circle cx="792" cy="172" r="13" fill="#fff" stroke="#AAB4BE" stroke-width="1.6"/>
+  <circle cx="792" cy="172" r="5" fill="#D5DCE3"/>
+  <text class="t" x="792" y="202" text-anchor="middle" font-size="11" fill="#7B8A99">I</text>
+  <circle cx="842" cy="172" r="13" fill="#fff" stroke="#AAB4BE" stroke-width="1.6"/>
+  <circle cx="842" cy="172" r="5" fill="#D5DCE3"/>
+  <text class="t" x="842" y="202" text-anchor="middle" font-size="11" fill="#7B8A99">O</text>
+  <line x1="792" y1="218" x2="792" y2="232" stroke="#AAB4BE" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="842" y1="218" x2="842" y2="232" stroke="#AAB4BE" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <text class="t" x="817" y="248" text-anchor="middle" font-size="10" fill="#7B8A99">Not used</text>
 
-  <!-- Four microswitches -->
-  <g id="sw1">
-    <rect class="box" x="40" y="260" width="210" height="150" rx="8"/>
-    <text class="t h" x="56" y="286">Microswitch 1</text>
-    <text class="t m" x="56" y="306">SPDT</text>
-    <circle class="dot-blu" cx="72" cy="338" r="5"/>
-    <text class="t s" x="86" y="342">NO → key SW</text>
-    <circle cx="72" cy="364" r="5" fill="#fff" stroke="#657384" stroke-width="1.5"/>
-    <text class="t m" x="86" y="368">NC unused</text>
-    <circle class="dot-blk" cx="72" cy="390" r="5"/>
-    <text class="t s" x="86" y="394">COM</text>
+  <!-- +12 V and GND to both relays: route ABOVE the boxes, never into the legend -->
+  <path d="M248 150 H300 V88 H348 V159" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M348 88 H642 V159" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="t" x="430" y="82" font-size="12" font-weight="700" fill="#C0392B">+12 V DC</text>
+  <path d="M248 180 H300 V226 H398 V185" fill="none" stroke="#1A2A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M398 226 H692 V185" fill="none" stroke="#1A2A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="t" x="258" y="218" font-size="11" fill="#1A2A3A">GND (negative)</text>
+
+  <!-- Terminals legend: RIGHT COLUMN, no wires -->
+  <rect x="900" y="100" width="460" height="168" rx="10" fill="#F2F4F6" stroke="#D5DCE3" stroke-width="1.4"/>
+  <text class="t" x="920" y="128" font-size="16" font-weight="700" fill="#1A2A3A">SmartRelay terminals</text>
+  <text class="t" x="920" y="154" font-size="13" fill="#1A2A3A"><tspan font-weight="700">+12V</tspan>   12 V DC positive (power supply)</text>
+  <text class="t" x="920" y="176" font-size="13" fill="#1A2A3A"><tspan font-weight="700">L</tspan>        12 V DC negative (GND)</text>
+  <text class="t" x="920" y="198" font-size="13" fill="#1A2A3A"><tspan font-weight="700">SW</tspan>     switch input (Relay 1 = keys, Relay 2 = intercom)</text>
+  <text class="t" x="920" y="220" font-size="13" fill="#1A2A3A"><tspan font-weight="700">I</tspan>        relay input (not used)</text>
+  <text class="t" x="920" y="242" font-size="13" fill="#1A2A3A"><tspan font-weight="700">O</tspan>       relay output (not used)</text>
+
+  <!-- Notes: RIGHT COLUMN, no wires -->
+  <rect x="900" y="284" width="460" height="268" rx="10" fill="#EAF5FB" stroke="#8EBFDC" stroke-width="1.6"/>
+  <text class="t" x="920" y="314" font-size="16" font-weight="700" fill="#2471A3">Notes</text>
+  <text class="t" x="920" y="342" font-size="13" fill="#1A2A3A">1. Both relays are powered by a separate 12 V DC supply.</text>
+  <text class="t" x="920" y="372" font-size="13" fill="#1A2A3A">2. The four microswitches share Relay 1: NO contacts</text>
+  <text class="t" x="938" y="390" font-size="13" fill="#1A2A3A">in parallel to SW.</text>
+  <text class="t" x="920" y="420" font-size="13" fill="#1A2A3A">3. LED strip: last COM → LED → GND. On when no key</text>
+  <text class="t" x="938" y="438" font-size="13" fill="#1A2A3A">is hanging.</text>
+  <text class="t" x="920" y="468" font-size="13" fill="#1A2A3A">4. I and O terminals are not used.</text>
+  <text class="t" x="920" y="498" font-size="13" fill="#1A2A3A">5. The existing intercom uses Relay 2, a separate input.</text>
+  <text class="t" x="920" y="528" font-size="13" fill="#1A2A3A">6. Home Assistant owns alarm and phone notification.</text>
+
+  <!-- Microswitches dashed box -->
+  <rect x="40" y="268" width="832" height="300" rx="8" fill="#F8FBFD" stroke="#2471A3" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <text class="t" x="56" y="336" font-size="15" font-weight="700" fill="#2471A3">Microswitches</text>
+  <text class="t" x="56" y="356" font-size="13" fill="#2471A3">(4 in parallel)</text>
+
+  <!-- Blue NO bus to Relay 1 SW: stays inside the left column -->
+  <path d="M448 185 V258 H220 V318" fill="none" stroke="#2471A3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M220 318 H760" fill="none" stroke="#2471A3" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Four SPST-style switches (original drawing), bottom rail is COM -->
+  <!-- SW1 -->
+  <circle cx="220" cy="318" r="6.5" fill="#2471A3"/>
+  <line x1="214" y1="324" x2="196" y2="372" stroke="#1A2A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="220" cy="380" r="6.5" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <text class="t" x="220" y="304" text-anchor="middle" font-size="12" fill="#1A2A3A">Microswitch 1</text>
+  <text class="t" x="236" y="348" font-size="10" fill="#7B8A99">NO</text>
+  <text class="t" x="236" y="400" font-size="10" fill="#7B8A99">COM</text>
+
+  <!-- SW2 -->
+  <circle cx="400" cy="318" r="6.5" fill="#2471A3"/>
+  <line x1="394" y1="324" x2="376" y2="372" stroke="#1A2A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="400" cy="380" r="6.5" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <text class="t" x="400" y="304" text-anchor="middle" font-size="12" fill="#1A2A3A">Microswitch 2</text>
+  <text class="t" x="416" y="348" font-size="10" fill="#7B8A99">NO</text>
+  <text class="t" x="416" y="400" font-size="10" fill="#7B8A99">COM</text>
+
+  <!-- SW3 -->
+  <circle cx="580" cy="318" r="6.5" fill="#2471A3"/>
+  <line x1="574" y1="324" x2="556" y2="372" stroke="#1A2A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="580" cy="380" r="6.5" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <text class="t" x="580" y="304" text-anchor="middle" font-size="12" fill="#1A2A3A">Microswitch 3</text>
+  <text class="t" x="596" y="348" font-size="10" fill="#7B8A99">NO</text>
+  <text class="t" x="596" y="400" font-size="10" fill="#7B8A99">COM</text>
+
+  <!-- SW4 last -->
+  <circle cx="760" cy="318" r="6.5" fill="#2471A3"/>
+  <line x1="754" y1="324" x2="736" y2="372" stroke="#1A2A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="760" cy="380" r="6.5" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <text class="t" x="760" y="304" text-anchor="middle" font-size="12" fill="#1A2A3A">Microswitch 4</text>
+  <text class="t" x="776" y="348" font-size="10" fill="#7B8A99">NO</text>
+  <text class="t" x="700" y="400" font-size="10" fill="#7B8A99">COM (last)</text>
+
+  <!-- COM bus -->
+  <path d="M220 380 H760" fill="none" stroke="#1A2A3A" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- LED between last COM and GND: inside the dashed box, not over the notes -->
+  <path d="M760 380 V428" fill="none" stroke="#1A2A3A" stroke-width="3" stroke-linecap="round"/>
+  <rect x="648" y="428" width="224" height="52" rx="8" fill="#FDECEC" stroke="#C0392B" stroke-width="1.8"/>
+  <text class="t" x="760" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#7A1F18">LED strip</text>
+  <text class="t" x="760" y="466" text-anchor="middle" font-size="11" fill="#7A1F18">last COM → LED → GND</text>
+  <path d="M760 480 V536 H24 V226 H300" fill="none" stroke="#1A2A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="t" x="40" y="556" font-size="11" fill="#1A2A3A">To L (GND)</text>
+
+  <!-- Existing intercom: left of LED, still in the dashed box -->
+  <rect x="200" y="428" width="280" height="52" rx="8" fill="#fff" stroke="#C56B12" stroke-width="1.8"/>
+  <circle cx="220" cy="454" r="6" fill="#C56B12"/>
+  <text class="t" x="236" y="450" font-size="13" font-weight="700" fill="#1A2A3A">Existing intercom</text>
+  <text class="t" x="236" y="466" font-size="11" fill="#5D6D7E">monitored signal → Relay 2 SW</text>
+  <!-- orange stays in the gutter (x=884), below the LED, never over Notes -->
+  <path d="M480 454 V500 H884 V172 H755" fill="none" stroke="#C56B12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- How it works -->
+  <text class="t" x="40" y="590" font-size="18" font-weight="700" fill="#1A2A3A">How it works</text>
+
+  <rect x="40" y="606" width="196" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="52" y="628" font-size="13" font-weight="700" fill="#1A2A3A">1. Key weight</text>
+  <g transform="translate(108,662)" fill="#5D6D7E">
+    <circle cx="16" cy="16" r="12"/>
+    <circle cx="16" cy="16" r="5" fill="#F4F6F8"/>
+    <rect x="26" y="13" width="36" height="6" rx="1"/>
+    <rect x="50" y="19" width="5" height="10"/>
+    <rect x="58" y="19" width="5" height="7"/>
   </g>
-  <g id="sw2">
-    <rect class="box" x="270" y="260" width="210" height="150" rx="8"/>
-    <text class="t h" x="286" y="286">Microswitch 2</text>
-    <text class="t m" x="286" y="306">SPDT</text>
-    <circle class="dot-blu" cx="302" cy="338" r="5"/>
-    <text class="t s" x="316" y="342">NO → key SW</text>
-    <circle cx="302" cy="364" r="5" fill="#fff" stroke="#657384" stroke-width="1.5"/>
-    <text class="t m" x="316" y="368">NC unused</text>
-    <circle class="dot-blk" cx="302" cy="390" r="5"/>
-    <text class="t s" x="316" y="394">COM</text>
-  </g>
-  <g id="sw3">
-    <rect class="box" x="500" y="260" width="210" height="150" rx="8"/>
-    <text class="t h" x="516" y="286">Microswitch 3</text>
-    <text class="t m" x="516" y="306">SPDT</text>
-    <circle class="dot-blu" cx="532" cy="338" r="5"/>
-    <text class="t s" x="546" y="342">NO → key SW</text>
-    <circle cx="532" cy="364" r="5" fill="#fff" stroke="#657384" stroke-width="1.5"/>
-    <text class="t m" x="546" y="368">NC unused</text>
-    <circle class="dot-blk" cx="532" cy="390" r="5"/>
-    <text class="t s" x="546" y="394">COM</text>
-  </g>
-  <g id="sw4">
-    <rect class="box" x="730" y="260" width="210" height="150" rx="8"/>
-    <text class="t h" x="746" y="286">Microswitch 4</text>
-    <text class="t m" x="746" y="306">SPDT · last</text>
-    <circle class="dot-blu" cx="762" cy="338" r="5"/>
-    <text class="t s" x="776" y="342">NO → key SW</text>
-    <circle cx="762" cy="364" r="5" fill="#fff" stroke="#657384" stroke-width="1.5"/>
-    <text class="t m" x="776" y="368">NC unused</text>
-    <circle class="dot-blk" cx="762" cy="390" r="5"/>
-    <text class="t s" x="776" y="394">COM (last)</text>
-  </g>
+  <text class="t" x="52" y="762" font-size="12" fill="#3A4754">A key is placed</text>
+  <text class="t" x="52" y="778" font-size="12" fill="#3A4754">on the hook.</text>
 
-  <!-- Intercom -->
-  <rect class="box" x="980" y="260" width="260" height="150" rx="8"/>
-  <text class="t h" x="996" y="290">Existing intercom</text>
-  <text class="t s" x="996" y="314">Monitored electrical signal</text>
-  <text class="t m" x="996" y="336">Not the hook switches</text>
-  <circle class="dot-org" cx="996" cy="372" r="6"/>
-  <text class="t s" x="1012" y="376">→ Relay 2 SW</text>
+  <text class="t" x="250" y="710" font-size="22" fill="#AAB4BE">→</text>
 
-  <!-- LED -->
-  <rect class="ledbox" x="730" y="444" width="210" height="78" rx="8"/>
-  <text class="t h" x="746" y="470" fill="#7A1F18">LED strip</text>
-  <text class="t s" x="746" y="490">last COM → LED → GND</text>
-  <text class="t m" x="746" y="508">ON when no key hanging</text>
+  <rect x="274" y="606" width="196" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="286" y="628" font-size="13" font-weight="700" fill="#1A2A3A">2. Hook moves down</text>
+  <path d="M352 668v8c0 18 14 28 32 28s32-10 32-28v-8" fill="none" stroke="#2471A3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M416 712 l0 18" stroke="#2471A3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M416 734 l-6 -10 h12 z" fill="#2471A3"/>
+  <text class="t" x="286" y="762" font-size="12" fill="#3A4754">The hook moves</text>
+  <text class="t" x="286" y="778" font-size="12" fill="#3A4754">down due to the weight.</text>
 
-  <!-- Blue NO bus to Relay 1 SW -->
-  <path class="w blu" d="M72 338 H762"/>
-  <path class="w blu" d="M530 172 V230 H72 V338"/>
+  <text class="t" x="484" y="710" font-size="22" fill="#AAB4BE">→</text>
 
-  <!-- Black COM bus + LED to GND -->
-  <path class="w blk" d="M72 390 H762"/>
-  <path class="w blk" d="M762 390 V444"/>
-  <path class="w blk" d="M835 522 V560 H420 V172"/>
+  <rect x="508" y="606" width="196" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="520" y="628" font-size="13" font-weight="700" fill="#1A2A3A">3. Microswitch changes</text>
+  <circle cx="568" cy="698" r="7" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <circle cx="640" cy="698" r="7" fill="#fff" stroke="#1A2A3A" stroke-width="2.2"/>
+  <line x1="575" y1="698" x2="632" y2="678" stroke="#1A2A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <text class="t" x="520" y="762" font-size="12" fill="#3A4754">The microswitch is</text>
+  <text class="t" x="520" y="778" font-size="12" fill="#3A4754">activated.</text>
 
-  <!-- Orange intercom to Relay 2 SW -->
-  <path class="w org" d="M996 372 H920 V172 H850"/>
+  <text class="t" x="718" y="710" font-size="22" fill="#AAB4BE">→</text>
 
-  <!-- Legend -->
-  <rect class="note" x="40" y="444" width="660" height="78" rx="8"/>
-  <text class="t h" x="56" y="470">Legend</text>
-  <circle class="dot-red" cx="64" cy="494" r="5"/>
-  <text class="t s" x="76" y="498">+12 V</text>
-  <circle class="dot-blk" cx="160" cy="494" r="5"/>
-  <text class="t s" x="172" y="498">GND</text>
-  <circle class="dot-blu" cx="250" cy="494" r="5"/>
-  <text class="t s" x="262" y="498">key SW (shared)</text>
-  <circle class="dot-org" cx="430" cy="494" r="5"/>
-  <text class="t s" x="442" y="498">intercom SW (separate)</text>
+  <rect x="742" y="606" width="196" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="754" y="628" font-size="13" font-weight="700" fill="#1A2A3A">4. Relay 1 input</text>
+  <text class="t" x="840" y="692" text-anchor="middle" font-size="15" font-weight="700" fill="#2471A3">NO → SW</text>
+  <text class="t" x="840" y="714" text-anchor="middle" font-size="13" fill="#1A2A3A">shared key input</text>
+  <text class="t" x="754" y="762" font-size="12" fill="#3A4754">Relay 1 sees key</text>
+  <text class="t" x="754" y="778" font-size="12" fill="#3A4754">present / not present.</text>
 
-  <!-- Notes -->
-  <rect class="note" x="40" y="548" width="1200" height="180" rx="8"/>
-  <text class="t h" x="56" y="580">What the drawing shows</text>
-  <text class="t s" x="56" y="608">1. The four microswitches share one input on Relay 1. The system sees key present / not present, not which hook moved.</text>
-  <text class="t s" x="56" y="636">2. The LED strip is wired between the last COM and GND. With no key hanging, this path supplies the LEDs.</text>
-  <text class="t s" x="56" y="664">3. The existing intercom uses Relay 2, a second input. Home Assistant sends a phone notification when that signal is active.</text>
-  <text class="t s" x="56" y="692">4. Alarm behaviour stays in Home Assistant. No microcontroller or custom PCB is claimed.</text>
+  <text class="t" x="952" y="710" font-size="22" fill="#AAB4BE">→</text>
+
+  <rect x="976" y="606" width="196" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="988" y="628" font-size="13" font-weight="700" fill="#1A2A3A">5. LED if empty</text>
+  <rect x="1028" y="668" width="92" height="18" rx="3" fill="#E74C3C"/>
+  <rect x="1034" y="672" width="10" height="10" rx="2" fill="#FDECEC"/>
+  <rect x="1048" y="672" width="10" height="10" rx="2" fill="#FDECEC"/>
+  <rect x="1062" y="672" width="10" height="10" rx="2" fill="#FDECEC"/>
+  <rect x="1076" y="672" width="10" height="10" rx="2" fill="#FDECEC"/>
+  <rect x="1090" y="672" width="10" height="10" rx="2" fill="#FDECEC"/>
+  <text class="t" x="988" y="762" font-size="12" fill="#3A4754">No key hanging:</text>
+  <text class="t" x="988" y="778" font-size="12" fill="#3A4754">LED strip is on.</text>
+
+  <text class="t" x="1186" y="710" font-size="22" fill="#AAB4BE">→</text>
+
+  <rect x="1210" y="606" width="150" height="196" rx="10" fill="#F4F6F8"/>
+  <text class="t" x="1222" y="628" font-size="13" font-weight="700" fill="#1A2A3A">6. Home Assistant</text>
+  <path d="M1268 678h36l8 12v28h-52v-28z" fill="#41BDF5"/>
+  <path d="M1260 678 l26 -18 l26 18" fill="#41BDF5"/>
+  <rect x="1280" y="694" width="12" height="12" fill="#fff"/>
+  <text class="t" x="1222" y="762" font-size="12" fill="#3A4754">Alarm and phone</text>
+  <text class="t" x="1222" y="778" font-size="12" fill="#3A4754">notification.</text>
+
+  <text class="t" x="40" y="828" font-size="12" fill="#5D6D7E">The LED path (last COM → LED → GND) and the intercom input are shown only in this drawing. I and O remain unused.</text>
 </svg>
