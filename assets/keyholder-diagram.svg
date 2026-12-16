@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Key Holder — electrical diagram</title>
+  <desc id="desc">Four SPDT microswitches share one key-presence input. The LED strip is wired between the last COM and GND and is powered when no key is hanging. A second relay input monitors the existing intercom.</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; fill: #202b38; }
+    .title { font-size: 22px; font-weight: 800; fill: #173b63; }
+    .sub { font-size: 13px; fill: #657384; }
+    .h { font-size: 13px; font-weight: 700; fill: #173b63; }
+    .s { font-size: 12px; fill: #202b38; }
+    .muted { font-size: 11px; fill: #657384; }
+    .box { fill: #fff; stroke: #dce4ec; stroke-width: 1.5; }
+    .navy { fill: #173b63; }
+    .led { fill: #f8e6e6; stroke: #c0392b; stroke-width: 1.5; }
+    .note { fill: #f3f6f9; stroke: #dce4ec; stroke-width: 1.5; }
+    .sw { fill: #fff; stroke: #2468a2; stroke-width: 1.6; }
+    .wire { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #c0392b; }
+    .blk { stroke: #202b38; }
+    .blu { stroke: #2468a2; }
+    .org { stroke: #c56b12; }
+  </style>
+  <rect width="1100" height="620" fill="#ffffff"/>
+  <text class="title" x="32" y="40">Smart Key Holder — Wiring</text>
+  <text class="sub" x="32" y="62">Key presence, LED strip (last COM → GND), separate intercom input</text>
+
+  <!-- 12V -->
+  <rect class="box" x="32" y="92" width="160" height="78" rx="6"/>
+  <text class="h" x="44" y="118">12 V DC</text>
+  <text class="s" x="44" y="140">Power supply</text>
+  <circle cx="176" cy="128" r="5" fill="#c0392b"/>
+  <text class="muted" x="118" y="132">+12V</text>
+  <circle cx="176" cy="152" r="5" fill="#202b38"/>
+  <text class="muted" x="118" y="156">GND</text>
+
+  <!-- Relay 1 -->
+  <rect class="box" x="260" y="92" width="250" height="100" rx="6"/>
+  <text class="h" x="276" y="118">Relay 1 — keys</text>
+  <text class="s" x="276" y="138">Shared key-presence input</text>
+  <circle cx="292" cy="164" r="6" fill="#c0392b"/>
+  <text class="muted" x="304" y="168">+12V</text>
+  <circle cx="368" cy="164" r="6" fill="#202b38"/>
+  <text class="muted" x="380" y="168">L / GND</text>
+  <circle cx="460" cy="164" r="6" fill="#2468a2"/>
+  <text class="muted" x="472" y="168">SW</text>
+
+  <!-- Relay 2 -->
+  <rect class="box" x="548" y="92" width="250" height="100" rx="6"/>
+  <text class="h" x="564" y="118">Relay 2 — intercom</text>
+  <text class="s" x="564" y="138">Separate input, not the hooks</text>
+  <circle cx="564" cy="164" r="6" fill="#c0392b"/>
+  <text class="muted" x="576" y="168">+12V</text>
+  <circle cx="640" cy="164" r="6" fill="#202b38"/>
+  <text class="muted" x="652" y="168">L / GND</text>
+  <circle cx="732" cy="164" r="6" fill="#c56b12"/>
+  <text class="muted" x="744" y="168">SW</text>
+
+  <!-- HA -->
+  <rect class="navy" x="832" y="92" width="236" height="100" rx="6"/>
+  <text x="848" y="128" fill="#ffffff" font-size="13" font-weight="700">Home Assistant</text>
+  <text x="848" y="150" fill="#dce4ec" font-size="12">Alarm automations</text>
+  <text x="848" y="170" fill="#dce4ec" font-size="12">Phone notification (intercom)</text>
+
+  <!-- Microswitches -->
+  <g id="switches">
+    <rect class="sw" x="32" y="230" width="200" height="118" rx="6"/>
+    <rect class="sw" x="248" y="230" width="200" height="118" rx="6"/>
+    <rect class="sw" x="464" y="230" width="200" height="118" rx="6"/>
+    <rect class="sw" x="680" y="230" width="200" height="118" rx="6"/>
+    <text class="h" x="44" y="254">Microswitch 1</text>
+    <text class="h" x="260" y="254">Microswitch 2</text>
+    <text class="h" x="476" y="254">Microswitch 3</text>
+    <text class="h" x="692" y="254">Microswitch 4</text>
+    <text class="muted" x="44" y="274">SPDT · NC / NO / COM</text>
+    <text class="muted" x="260" y="274">SPDT · NC / NO / COM</text>
+    <text class="muted" x="476" y="274">SPDT · NC / NO / COM</text>
+    <text class="muted" x="692" y="274">SPDT · NC / NO / COM</text>
+    <circle cx="68" cy="308" r="5" fill="#2468a2"/>
+    <circle cx="284" cy="308" r="5" fill="#2468a2"/>
+    <circle cx="500" cy="308" r="5" fill="#2468a2"/>
+    <circle cx="716" cy="308" r="5" fill="#2468a2"/>
+    <text class="muted" x="80" y="312">NO (shared SW)</text>
+    <text class="muted" x="296" y="312">NO (shared SW)</text>
+    <text class="muted" x="512" y="312">NO (shared SW)</text>
+    <text class="muted" x="728" y="312">NO (shared SW)</text>
+    <circle cx="68" cy="332" r="5" fill="#202b38"/>
+    <circle cx="284" cy="332" r="5" fill="#202b38"/>
+    <circle cx="500" cy="332" r="5" fill="#202b38"/>
+    <circle cx="716" cy="332" r="5" fill="#202b38"/>
+    <text class="muted" x="80" y="336">COM</text>
+    <text class="muted" x="296" y="336">COM</text>
+    <text class="muted" x="512" y="336">COM</text>
+    <text class="muted" x="728" y="336">COM (last)</text>
+  </g>
+
+  <!-- LED -->
+  <rect class="led" x="680" y="372" width="200" height="70" rx="6"/>
+  <text class="h" x="696" y="398" fill="#7a1f18">LED strip</text>
+  <text class="s" x="696" y="418">Last COM → LED → GND</text>
+  <text class="muted" x="696" y="434">On when no key is hanging</text>
+
+  <!-- Intercom block -->
+  <rect class="box" x="832" y="230" width="236" height="118" rx="6"/>
+  <text class="h" x="848" y="258">Existing intercom</text>
+  <text class="s" x="848" y="280">Monitored electrical signal</text>
+  <text class="s" x="848" y="300">Not a button-press sensor</text>
+  <text class="muted" x="848" y="324">→ Relay 2 SW</text>
+
+  <!-- Wires -->
+  <path class="wire red" d="M176 128 H260"/>
+  <path class="wire blk" d="M176 152 H260"/>
+  <path class="wire blu" d="M132 308 H716"/>
+  <path class="wire blu" d="M460 164 V200 H132 V308"/>
+  <path class="wire blk" d="M68 332 H716"/>
+  <path class="wire blk" d="M716 332 V372"/>
+  <path class="wire org" d="M948 348 V200 H732 V164"/>
+
+  <!-- Notes -->
+  <rect class="note" x="32" y="468" width="1036" height="128" rx="6"/>
+  <text class="h" x="48" y="496">What this drawing claims</text>
+  <text class="s" x="48" y="520">1. The four microswitches share one input: the system sees key present / not present, not which hook moved.</text>
+  <text class="s" x="48" y="542">2. With no key hanging, the circuit supplies the LED strip. The LEDs are wired between the last COM and GND.</text>
+  <text class="s" x="48" y="564">3. The intercom uses a second, separate relay input. Home Assistant sends a phone notification when that signal is active.</text>
+  <text class="s" x="48" y="586">4. Alarm behaviour stays in Home Assistant. No microcontroller or custom PCB is claimed.</text>
+</svg>

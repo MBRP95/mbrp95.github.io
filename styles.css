@@ -690,6 +690,13 @@ nav a:hover { color: var(--accent); }
   font-weight: 800;
   color: var(--accent);
 }
+.block h3 {
+  margin: 16px 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.block h3:first-child { margin-top: 0; }
 .block p { margin: 0 0 12px; color: var(--muted); }
 .block ul { margin: 0; padding-left: 18px; color: var(--muted); }
 .block li { margin: 0 0 8px; }
