@@ -46,26 +46,36 @@
   <main id="content">
     <header class="page-hero">
       <div class="wrap">
-        <p class="cat">04 · IoT e automazione</p>
+        <p class="cat">02 · IoT e automazione</p>
         <h1>Smart Key Holder</h1>
-        <p class="lede">Appendi la chiave e l’allarme può armarsi. Togli la chiave e può disarmarsi. Non si apre un’app. Il portachiavi non contiene la logica d’allarme.</p>
+        <p class="lede">Un portachiavi fisico che rileva la presenza delle chiavi, gestisce un indicatore luminoso e si integra con Home Assistant. Include anche una notifica smartphone quando viene attivato il citofono tradizionale.</p>
         <div class="actions"><a class="button" href="https://github.com/MBRP95/SmartKeyHolder" rel="noopener noreferrer">Repository</a><span class="muted-note">Nessuna demo pubblica.</span></div>
       </div>
     </header>
     <article class="blocks">
       <div class="wrap">
-        <section class="block"><h2>Il problema</h2><div class="body"><p>In casa c’era già un allarme in Home Assistant. Non tutti volevano usare telefono o cruscotto. L’azione doveva essere fisica, ovvia e arrivare comunque all’automazione esistente.</p></div></section>
-        <section class="block"><h2>La soluzione</h2><div class="body"><p>Un portachiavi a muro commerciale con cassetto e quattro ganci doppi. Ogni gancio è accoppiato a un microswitch a leva a rullo: il peso della chiave chiude un contatto. I quattro contatti condividono un ingresso su uno smart relay a 12 V. Il relay segnala il contatto a Home Assistant, che decide cosa fa l’allarme.</p></div></section>
-        <section class="block"><h2>Funzioni principali</h2><div class="body"><ul><li>Adattamento meccanico di un prodotto esistente, non un nuovo contenitore.</li><li>Quattro microswitch SPDT a leva a rullo, cablati in parallelo.</li><li>Alimentazione 12 V DC per il relay; I e O inutilizzati nello schema pubblicato.</li><li>Home Assistant possiede la routine d’allarme. L’esempio notte legge key_holder_active.</li></ul></div></section>
-        <section class="block"><h2>Architettura e tecnologie</h2><div class="body"><p>Chiave sul gancio → microswitch chiude → SW verso L (GND) → ingresso smart relay → Home Assistant. Un ingresso condiviso non dice quale gancio si è mosso. Nel repository non sono descritti microcontrollore, modulo radio o PCB custom.</p></div></section>
-        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il problema, scelto l’adattamento meccanico e il cablaggio, e deciso di lasciare la logica d’allarme in Home Assistant. Ho verificato l’azione fisica rispetto a quel comportamento previsto.</p></div></section>
-        <section class="block"><h2>Confini di scopo</h2><div class="body"><p>Un solo ingresso condiviso, quindi il sistema non distingue quale gancio si muove. Progetto personale; non c’è una demo pubblica.</p></div></section>
-        <section class="block"><h2>Immagini</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Fotografia del cassetto dal repository."><figcaption>Fotografia del cassetto dal repository.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati." loading="lazy"><figcaption>Schema elettrico: alimentazione 12 V, quattro microswitch in parallelo tra SW e L. I e O inutilizzati.</figcaption></figure></div></div></section>
+        <section class="block"><h2>Il problema</h2><div class="body"><p>L'obiettivo era rendere l'allarme domestico accessibile attraverso un gesto fisico, senza dover aprire un'app o usare un dashboard. In parallelo, serviva ricevere una notifica quando qualcuno attiva il citofono tradizionale, senza sostituire l'impianto esistente.</p></div></section>
+        <section class="block"><h2>La soluzione</h2><div class="body"><p>Un portachiavi commerciale a muro è stato adattato mantenendo la struttura esterna. I ganci azionano microswitch che rilevano la presenza delle chiavi. Il sistema comunica lo stato a Home Assistant, che gestisce la logica dell'allarme. Sotto il portachiavi è stata aggiunta una striscia LED con controller dedicato, mentre un secondo ingresso rileva il segnale associato all'attivazione del citofono.</p></div></section>
+        <section class="block"><h2>Funzionamento</h2><div class="body">
+          <h3>Rilevamento delle chiavi</h3>
+          <p>Ogni gancio aziona un microswitch quando viene appesa una chiave. I quattro microswitch condividono un unico ingresso: il sistema rileva quindi se è presente almeno una chiave, ma non identifica quale gancio è stato utilizzato.</p>
+          <h3>Illuminazione di stato</h3>
+          <p>Il LED fornisce un'indicazione immediata dello stato del portachiavi: si accende quando non ci sono chiavi appese e si spegne quando viene inserita almeno una chiave, indipendentemente dal gancio utilizzato.</p>
+          <h3>Allarme e Home Assistant</h3>
+          <p>Il cambio di stato rilevato dai microswitch viene comunicato a Home Assistant. Le automazioni della piattaforma gestiscono il comportamento dell'allarme, mantenendo separata la rilevazione fisica dalla logica domotica.</p>
+          <h3>Notifica del citofono</h3>
+          <p>Un secondo ingresso, gestito separatamente, monitora il segnale associato all'attivazione del citofono tradizionale. Quando il segnale cambia, Home Assistant riceve l'evento e invia una notifica allo smartphone. Il citofono originale resta installato e continua a funzionare.</p>
+        </div></section>
+        <section class="block"><h2>Architettura</h2><div class="body"><p>Il sistema è composto da due percorsi di rilevamento indipendenti: uno per la presenza delle chiavi e uno per il segnale del citofono. L'illuminazione ha una funzione di feedback visivo; Home Assistant resta responsabile delle automazioni dell'allarme e delle notifiche.</p><p>Lo schema seguente documenta il circuito di rilevamento delle chiavi. Il collegamento del citofono è separato e deve essere verificato rispetto al segnale effettivamente monitorato.</p></div></section>
+        <section class="block"><h2>Componenti e tecnologie</h2><div class="body"><ul><li>Portachiavi a muro esistente con cassetto e quattro ganci doppi.</li><li>Quattro microswitch meccanici.</li><li>Ingressi a relè per il rilevamento delle chiavi e del citofono.</li><li>Striscia LED con controller dedicato.</li><li>Home Assistant per automazioni e notifiche smartphone.</li></ul></div></section>
+        <section class="block"><h2>Il mio contributo</h2><div class="body"><p>Ho definito il comportamento desiderato, progettato l'adattamento meccanico dei ganci, organizzato il rilevamento tramite microswitch e integrato illuminazione e ingressi con Home Assistant. Ho inoltre mantenuto il citofono tradizionale, aggiungendo la possibilità di ricevere notifiche senza sostituire l'impianto esistente.</p></div></section>
+        <section class="block"><h2>Limiti e considerazioni</h2><div class="body"><ul><li>L'ingresso condiviso rileva la presenza di chiavi, ma non distingue il singolo gancio.</li><li>La notifica del citofono dipende dal segnale monitorato e non costituisce una misura diretta della pressione del pulsante.</li><li>Il LED indica se il portachiavi è vuoto o in uso, ma non identifica le singole chiavi.</li></ul></div></section>
+        <section class="block"><h2>Immagini e schema</h2><div class="body"><div class="shots"><figure><img class="shot" src="/assets/keyholder-wiring.webp" alt="Vano interno del portachiavi con cablaggio e componenti."><figcaption>Vano interno e cablaggio.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Schema elettrico del circuito di rilevamento delle chiavi." loading="lazy"><figcaption>Schema del circuito di rilevamento delle chiavi.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
       <a href="/it/pianificatore-turni/">Precedente: Pianificatore Turni</a>
-      <a href="/it/home-assistant/">Successivo: Home Assistant</a>
+      <a href="/it/preventivatore-energia/">Successivo: Preventivatore Energia</a>
     </nav>
   </main>
   <footer>
