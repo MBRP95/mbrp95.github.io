@@ -46,26 +46,36 @@
   <main id="content">
     <header class="page-hero">
       <div class="wrap">
-        <p class="cat">04 · IoT &amp; Automation</p>
+        <p class="cat">02 · IoT &amp; Automation</p>
         <h1>Smart Key Holder</h1>
-        <p class="lede">Hang the key, and the alarm can arm. Take the key, and the alarm can disarm. The person does not open an app. The key holder does not contain the alarm logic.</p>
+        <p class="lede">A physical key holder that detects key presence, controls a status light and integrates with Home Assistant. It also sends a smartphone notification when the traditional intercom is activated.</p>
         <div class="actions"><a class="button" href="https://github.com/MBRP95/SmartKeyHolder" rel="noopener noreferrer">Repository</a><span class="muted-note">No public live demo.</span></div>
       </div>
     </header>
     <article class="blocks">
       <div class="wrap">
-        <section class="block"><h2>The problem</h2><div class="body"><p>The house already had an alarm in Home Assistant. Not everyone wanted to use a phone or a dashboard. The action had to be physical, obvious and still reach the existing automation.</p></div></section>
-        <section class="block"><h2>The solution</h2><div class="body"><p>A commercial wall key holder with a drawer and four double hooks. Each hook is coupled to a roller-lever microswitch so the weight of a key closes a contact. The four contacts share one input on a 12 V smart relay. The relay reports the contact to Home Assistant, which decides what the alarm does.</p></div></section>
-        <section class="block"><h2>Main features</h2><div class="body"><ul><li>Mechanical adaptation of an existing product, not a new enclosure.</li><li>Four SPDT roller-lever microswitches, wired in parallel.</li><li>12 V DC supply for the relay; I and O unused in the published diagram.</li><li>Home Assistant owns the alarm routine. The night example reads key_holder_active.</li></ul></div></section>
-        <section class="block"><h2>Architecture and technologies</h2><div class="body"><p>Key on hook → microswitch closes → SW to L (GND) → smart relay input → Home Assistant. One shared input cannot tell which hook moved. No microcontroller, radio module or custom PCB is described in the repository.</p></div></section>
-        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the problem, chose the mechanical adaptation and the wiring, and decided to keep the alarm logic in Home Assistant. I tested the physical action against that intended behaviour.</p></div></section>
-        <section class="block"><h2>Scope</h2><div class="body"><p>A single shared input, so the system cannot tell which hook moved. Personal project; there is no public live demo.</p></div></section>
-        <section class="block"><h2>Images</h2><div class="body"><div class="shots"><figure class=""><img class="shot" src="/assets/keyholder-wiring.webp" alt="Repository photograph of the drawer."><figcaption>Repository photograph of the drawer.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused." loading="lazy"><figcaption>Electrical diagram: 12 V supply, four microswitches in parallel between SW and L. I and O unused.</figcaption></figure></div></div></section>
+        <section class="block"><h2>The problem</h2><div class="body"><p>The goal was to make the home alarm accessible through a physical action, without opening an app or using a dashboard. A smartphone notification was also needed when the traditional intercom was activated, without replacing the existing installation.</p></div></section>
+        <section class="block"><h2>The solution</h2><div class="body"><p>An existing wall-mounted key holder was modified while keeping its external structure. The hooks operate microswitches that detect whether keys are present. The system reports its state to Home Assistant, which manages the alarm logic. An LED strip with a dedicated controller was added underneath the key holder, while a separate input monitors the signal associated with activation of the intercom.</p></div></section>
+        <section class="block"><h2>How it works</h2><div class="body">
+          <h3>Key detection</h3>
+          <p>Each hook operates a microswitch when a key is hung on it. The four microswitches share one input, so the system detects whether at least one key is present but cannot identify which hook is being used.</p>
+          <h3>Status lighting</h3>
+          <p>The LED provides immediate visual feedback: it turns on when no keys are hanging and switches off as soon as at least one key is placed on a hook.</p>
+          <h3>Alarm and Home Assistant</h3>
+          <p>The state change detected by the microswitches is reported to Home Assistant. Its automations manage the alarm behaviour, keeping physical detection separate from the home-automation logic.</p>
+          <h3>Intercom notification</h3>
+          <p>A separate input monitors the signal associated with activation of the traditional intercom. When the signal changes, Home Assistant receives the event and sends a smartphone notification. The original intercom remains installed and operational.</p>
+        </div></section>
+        <section class="block"><h2>Architecture</h2><div class="body"><p>The system has two independent detection paths: one for key presence and one for the intercom signal. The LED provides visual feedback; Home Assistant remains responsible for alarm automations and notifications.</p><p>The diagram below documents the key-detection circuit. The intercom connection is separate and must be checked against the signal actually being monitored.</p></div></section>
+        <section class="block"><h2>Components and technologies</h2><div class="body"><ul><li>Existing wall-mounted key holder with drawer and four double hooks.</li><li>Four mechanical microswitches.</li><li>Relay inputs for key detection and intercom monitoring.</li><li>LED strip with a dedicated controller.</li><li>Home Assistant for automations and smartphone notifications.</li></ul></div></section>
+        <section class="block"><h2>My contribution</h2><div class="body"><p>I defined the intended behaviour, designed the mechanical adaptation of the hooks, arranged microswitch-based detection and integrated the lighting and inputs with Home Assistant. I also kept the traditional intercom in place while adding smartphone notifications without replacing the existing installation.</p></div></section>
+        <section class="block"><h2>Limitations and considerations</h2><div class="body"><ul><li>The shared input detects key presence but cannot identify the individual hook.</li><li>The intercom notification depends on the monitored signal and is not a direct measurement of the button press.</li><li>The LED indicates whether the key holder is empty or in use; it does not identify individual keys.</li></ul></div></section>
+        <section class="block"><h2>Images and diagram</h2><div class="body"><div class="shots"><figure><img class="shot" src="/assets/keyholder-wiring.webp" alt="Key holder internal compartment with wiring and components."><figcaption>Internal compartment and wiring.</figcaption></figure><figure class="half"><img class="shot" src="/assets/keyholder-diagram.webp" alt="Electrical diagram of the key-detection circuit." loading="lazy"><figcaption>Key-detection circuit diagram.</figcaption></figure></div></div></section>
       </div>
     </article>
     <nav class="wrap pager">
       <a href="/en/pianificatore-turni/">Previous: Pianificatore Turni</a>
-      <a href="/en/home-assistant/">Next: Home Assistant</a>
+      <a href="/en/preventivatore-energia/">Next: Preventivatore Energia</a>
     </nav>
   </main>
   <footer>
