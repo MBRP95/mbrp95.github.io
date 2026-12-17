@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Statistiche — MBRP</title>
+  <title>Accesso — MBRP</title>
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#173B63">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live19">
-  <script defer src="/js/lang.js?v=live19"></script>
+  <link rel="stylesheet" href="/styles.css?v=live20">
+  <script defer src="/js/lang.js?v=live20"></script>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
@@ -31,21 +31,32 @@
   </header>
 
   <main id="content" class="wrap cv">
-    <p class="kicker">Solo per te</p>
-    <h1>Statistiche</h1>
-    <p>Questa pagina non è nel menu e i motori di ricerca non la indicizzano. Aprila da questo browser: da quel momento le tue visite e i tuoi download non vengono contati.</p>
-    <div class="stats-grid" data-stats>
-      <div>
-        <span>Visite</span>
-        <b data-stat="visits">…</b>
+    <form class="stats-lock" data-stats-lock>
+      <p class="kicker">Riservato</p>
+      <h1>Accesso</h1>
+      <p>Questa pagina è protetta da password.</p>
+      <label for="stats-password">Password</label>
+      <input id="stats-password" type="password" name="password" autocomplete="current-password" required>
+      <button class="button" type="submit">Entra</button>
+      <p class="muted-note" data-stats-wrong hidden>Password non corretta.</p>
+    </form>
+    <div data-stats-panel hidden>
+      <p class="kicker">Solo per te</p>
+      <h1>Statistiche</h1>
+      <p>Da questo browser le tue visite e i tuoi download non vengono contati.</p>
+      <div class="stats-grid" data-stats>
+        <div>
+          <span>Visite</span>
+          <b data-stat="visits">…</b>
+        </div>
+        <div>
+          <span>CV scaricati</span>
+          <b data-stat="cv">…</b>
+        </div>
       </div>
-      <div>
-        <span>CV scaricati</span>
-        <b data-stat="cv">…</b>
-      </div>
+      <p class="muted-note">Una visita è una sessione del browser, non una persona unica. Chi ha JavaScript disattivato non viene contato.</p>
+      <p class="muted-note" data-stats-error hidden>Non riesco a leggere i numeri in questo momento. Riprova tra poco.</p>
     </div>
-    <p class="muted-note">Una visita è una sessione del browser, non una persona unica. Chi ha JavaScript disattivato non viene contato.</p>
-    <p class="muted-note" data-stats-error hidden>Non riesco a leggere i numeri in questo momento. Riprova tra poco.</p>
   </main>
   <footer>
     <div class="wrap foot">

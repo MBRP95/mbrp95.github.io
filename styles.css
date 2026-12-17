@@ -825,6 +825,30 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
 @media (max-width: 640px) {
   .stats-grid { grid-template-columns: 1fr; }
 }
+.stats-lock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 28rem;
+}
+.stats-lock h1,
+.stats-lock .kicker,
+.stats-lock p { margin: 0; }
+.stats-lock label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.stats-lock input[type="password"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+}
 
 @media (max-width: 900px) {
   .site-header .wrap {

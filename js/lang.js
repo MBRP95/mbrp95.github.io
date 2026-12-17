@@ -135,40 +135,47 @@
 
   var STATS_NS = "mbrp95.github.io";
   var STATS_API = "https://abacus.jasoncameron.dev";
-  var OWNER_KEY = "mbrp-owner";
+  var AUTH_KEY = "mbrp-stats-auth";
   var VISIT_KEY = "mbrp-visit";
+  var STATS_HASH =
+    "55ad2150bfade25e8d3299cbf27b7ceb7277e8fdc555ab0c6b1c90102ba0028c";
 
   function isLiveHost() {
     return location.hostname === "mbrp95.github.io";
   }
 
-  function isOwner() {
+  function isAuthed() {
     try {
-      return localStorage.getItem(OWNER_KEY) === "1";
+      return localStorage.getItem(AUTH_KEY) === "1";
     } catch (e) {
       return false;
     }
   }
 
-  function markOwner() {
+  function markAuthed() {
     try {
-      localStorage.setItem(OWNER_KEY, "1");
+      localStorage.setItem(AUTH_KEY, "1");
     } catch (e) {}
   }
 
-  function statsRequest(path) {
+  function isStatsPage() {
+    return /\/stats\/?$/.test(path);
+  }
+
+  function statsRequest(pathName) {
     var ctrl = new AbortController();
     var timer = setTimeout(function () {
       ctrl.abort();
     }, 4000);
-    return fetch(STATS_API + path, { signal: ctrl.signal, mode: "cors" }).then(
-      function (res) {
-        clearTimeout(timer);
-        if (res.status === 404) return { value: 0 };
-        if (!res.ok) throw new Error("stats");
-        return res.json();
-      }
-    );
+    return fetch(STATS_API + pathName, {
+      signal: ctrl.signal,
+      mode: "cors",
+    }).then(function (res) {
+      clearTimeout(timer);
+      if (res.status === 404) return { value: 0 };
+      if (!res.ok) throw new Error("stats");
+      return res.json();
+    });
   }
 
   function readCount(key) {
@@ -185,10 +192,21 @@
     });
   }
 
+  function hexSha256(text) {
+    return crypto.subtle
+      .digest("SHA-256", new TextEncoder().encode(text))
+      .then(function (buf) {
+        return Array.from(new Uint8Array(buf))
+          .map(function (b) {
+            return b.toString(16).padStart(2, "0");
+          })
+          .join("");
+      });
+  }
+
   function fillStats() {
     var root = document.querySelector("[data-stats]");
     if (!root) return;
-    markOwner();
     var visitsEl = root.querySelector("[data-stat=visits]");
     var cvEl = root.querySelector("[data-stat=cv]");
     Promise.all([readCount("visits"), readCount("cv-downloads")])
@@ -202,9 +220,49 @@
       });
   }
 
-  fillStats();
+  function showStats() {
+    var lock = document.querySelector("[data-stats-lock]");
+    var panel = document.querySelector("[data-stats-panel]");
+    if (lock) lock.hidden = true;
+    if (panel) panel.hidden = false;
+    markAuthed();
+    fillStats();
+  }
 
-  if (isLiveHost() && !isOwner() && !document.querySelector("[data-stats]")) {
+  function setupStatsGate() {
+    if (!isStatsPage()) return;
+    var form = document.querySelector("[data-stats-lock]");
+    if (isAuthed()) {
+      showStats();
+      return;
+    }
+    if (!form) return;
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var input = form.querySelector('input[type="password"]');
+      var wrong = form.querySelector("[data-stats-wrong]");
+      var value = input ? input.value : "";
+      hexSha256(value)
+        .then(function (hash) {
+          if (hash === STATS_HASH) {
+            showStats();
+            return;
+          }
+          if (wrong) wrong.hidden = false;
+          if (input) {
+            input.value = "";
+            input.focus();
+          }
+        })
+        .catch(function () {
+          if (wrong) wrong.hidden = false;
+        });
+    });
+  }
+
+  setupStatsGate();
+
+  if (isLiveHost() && !isAuthed() && !isStatsPage()) {
     try {
       if (!sessionStorage.getItem(VISIT_KEY)) {
         sessionStorage.setItem(VISIT_KEY, "1");
@@ -217,7 +275,7 @@
     var link = event.target.closest(
       'a[href*="/cv/Maria_Beatriz_Ragucci_Polato_"]'
     );
-    if (!link || !isLiveHost() || isOwner()) return;
+    if (!link || !isLiveHost() || isAuthed()) return;
     bumpCount("cv-downloads").catch(function () {});
   });
 })();
