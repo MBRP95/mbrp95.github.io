@@ -48,7 +48,9 @@
     });
   }
 
-  var shots = Array.prototype.slice.call(document.querySelectorAll(".shots img"));
+  var shots = Array.prototype.slice.call(
+    document.querySelectorAll(".shots img, .case-media img")
+  );
   if (shots.length) {
     var it = currentLang() === "it";
     var index = 0;
