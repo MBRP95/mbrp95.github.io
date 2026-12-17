@@ -49,7 +49,7 @@
   }
 
   var shots = Array.prototype.slice.call(
-    document.querySelectorAll(".shots img, .case-media img")
+    document.querySelectorAll(".shots img, .case-media img, .stats-shots img")
   );
   if (shots.length) {
     var it = currentLang() === "it";
@@ -204,15 +204,39 @@
       });
   }
 
+  function pageStatKey() {
+    var p = path.replace(/\/index\.html$/, "/");
+    if (p === "/" || p === "/it/" || p === "/en/" || p === "/it" || p === "/en") {
+      return "page-home";
+    }
+    if (p.indexOf("/cv") !== -1) return "page-cv";
+    if (p.indexOf("smart-key-holder") !== -1) return "page-key";
+    if (p.indexOf("pianificatore-turni") !== -1) return "page-turni";
+    return "";
+  }
+
   function fillStats() {
-    var root = document.querySelector("[data-stats]");
-    if (!root) return;
-    var visitsEl = root.querySelector("[data-stat=visits]");
-    var cvEl = root.querySelector("[data-stat=cv]");
-    Promise.all([readCount("visits"), readCount("cv-downloads")])
+    var visitsEl = document.querySelector("[data-stat=visits]");
+    var cvEl = document.querySelector("[data-stat=cv]");
+    var pageEls = Array.prototype.slice.call(
+      document.querySelectorAll("[data-page-stat]")
+    );
+    var keys = pageEls.map(function (el) {
+      return el.getAttribute("data-page-stat");
+    });
+    Promise.all(
+      [readCount("visits"), readCount("cv-downloads")].concat(
+        keys.map(function (key) {
+          return readCount(key);
+        })
+      )
+    )
       .then(function (values) {
         if (visitsEl) visitsEl.textContent = values[0].toLocaleString("it-IT");
         if (cvEl) cvEl.textContent = values[1].toLocaleString("it-IT");
+        pageEls.forEach(function (el, i) {
+          el.textContent = values[i + 2].toLocaleString("it-IT");
+        });
       })
       .catch(function () {
         var err = document.querySelector("[data-stats-error]");
@@ -267,6 +291,11 @@
       if (!sessionStorage.getItem(VISIT_KEY)) {
         sessionStorage.setItem(VISIT_KEY, "1");
         bumpCount("visits").catch(function () {});
+      }
+      var pageKey = pageStatKey();
+      if (pageKey && !sessionStorage.getItem("mbrp-" + pageKey)) {
+        sessionStorage.setItem("mbrp-" + pageKey, "1");
+        bumpCount(pageKey).catch(function () {});
       }
     } catch (e) {}
   }

@@ -10,10 +10,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=live20">
-  <script defer src="/js/lang.js?v=live20"></script>
+  <link rel="stylesheet" href="/styles.css?v=live21">
+  <script defer src="/js/lang.js?v=live21"></script>
 </head>
-<body>
+<body class="stats-page">
   <a class="skip" href="#content">Vai al contenuto</a>
   <header class="site-header">
     <div class="wrap">
@@ -56,6 +56,25 @@
       </div>
       <p class="muted-note">Una visita è una sessione del browser, non una persona unica. Chi ha JavaScript disattivato non viene contato.</p>
       <p class="muted-note" data-stats-error hidden>Non riesco a leggere i numeri in questo momento. Riprova tra poco.</p>
+      <h2 class="stats-sub">Pagine</h2>
+      <div class="stats-shots">
+        <figure>
+          <img src="/assets/stats/home.webp" alt="Home del portfolio" width="1440" height="900">
+          <figcaption>Home · <span data-page-stat="page-home">…</span> aperture</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/stats/keyholder.webp" alt="Pagina Smart Key Holder" width="1440" height="900">
+          <figcaption>Smart Key Holder · <span data-page-stat="page-key">…</span> aperture</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/stats/turni.webp" alt="Pagina Pianificatore Turni" width="1440" height="900">
+          <figcaption>Pianificatore Turni · <span data-page-stat="page-turni">…</span> aperture</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/stats/cv.webp" alt="Pagina curriculum" width="1440" height="900">
+          <figcaption>CV · <span data-page-stat="page-cv">…</span> aperture</figcaption>
+        </figure>
+      </div>
     </div>
   </main>
   <footer>
