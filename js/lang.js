@@ -49,7 +49,7 @@
   }
 
   var shots = Array.prototype.slice.call(
-    document.querySelectorAll(".shots img, .case-media img, .stats-shots img")
+    document.querySelectorAll(".shots img, .stats-shots img")
   );
   if (shots.length) {
     var it = currentLang() === "it";

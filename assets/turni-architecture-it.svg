@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Architettura del Pianificatore Turni</title>
+  <desc id="desc">Il pianificatore gira nel browser. Il lavoro offline sta in una cartella locale. Online usa Firebase Authentication e Firestore. I file Excel si scrivono sul computer.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; fill: #1a2421; }
+    .box { fill: #fbfaf6; stroke: #1a2421; stroke-width: 1.5; }
+    .accent { fill: #0c4f44; }
+    .label { font-size: 15px; font-weight: 650; }
+    .small { font-size: 12px; fill: #3e4743; }
+    .head { font-size: 13px; font-weight: 650; fill: #fbfaf6; }
+  </style>
+  <rect width="960" height="420" fill="#f4f1ea"/>
+  <text x="32" y="40" class="label">Pianificatore Turni — come si collegano i pezzi</text>
+  <text x="32" y="62" class="small">Verificato dal repository pubblico. Nessun dato dipendente è mostrato.</text>
+
+  <rect class="accent" x="32" y="92" width="896" height="36" rx="4"/>
+  <text x="48" y="115" class="head">Browser sul computer del negozio</text>
+
+  <rect class="box" x="32" y="148" width="270" height="110" rx="4"/>
+  <text x="48" y="176" class="label">Login</text>
+  <text x="48" y="198" class="small">index.html</text>
+  <text x="48" y="218" class="small">Account negozio o admin</text>
+  <text x="48" y="238" class="small">Firebase Authentication</text>
+
+  <rect class="box" x="344" y="148" width="292" height="110" rx="4"/>
+  <text x="360" y="176" class="label">Pianificatore</text>
+  <text x="360" y="198" class="small">Turni, riposi, straordinari</text>
+  <text x="360" y="218" class="small">Ferie, permessi e PAR</text>
+  <text x="360" y="238" class="small">Export Excel su questo computer</text>
+
+  <rect class="box" x="678" y="148" width="250" height="110" rx="4"/>
+  <text x="694" y="176" class="label">Archivio locale</text>
+  <text x="694" y="198" class="small">Cartella sul PC</text>
+  <text x="694" y="218" class="small">Per il lavoro offline</text>
+  <text x="694" y="238" class="small">OneDrive è il percorso documentato</text>
+
+  <rect class="box" x="32" y="300" width="420" height="84" rx="4"/>
+  <text x="48" y="330" class="label">Firebase Authentication</text>
+  <text x="48" y="354" class="small">La password umana è la password Auth.</text>
+  <text x="48" y="372" class="small">La vecchia chiave di login pubblica è bloccata.</text>
+
+  <rect class="box" x="508" y="300" width="420" height="84" rx="4"/>
+  <text x="524" y="330" class="label">Cloud Firestore</text>
+  <text x="524" y="354" class="small">Profilo negozio e archivio annuale.</text>
+  <text x="524" y="372" class="small">Ogni negozio vede solo il proprio archivio.</text>
+
+  <path d="M302 203 H344" stroke="#0c4f44" stroke-width="1.5" fill="none"/>
+  <path d="M636 203 H678" stroke="#0c4f44" stroke-width="1.5" fill="none"/>
+  <path d="M167 258 V300" stroke="#0c4f44" stroke-width="1.5" fill="none"/>
+  <path d="M490 258 V286 H718 V300" stroke="#0c4f44" stroke-width="1.5" fill="none"/>
+</svg>
