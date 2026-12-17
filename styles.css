@@ -792,6 +792,39 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
 .cv { padding: 64px 0 96px; max-width: 82ch; }
 .cv h1 { font-size: 42px; max-width: none; font-weight: 800; font-family: Syne, Inter, sans-serif; color: var(--navy); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 32px 0;
+}
+.stats-grid div {
+  margin: 0;
+  padding: 20px 24px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.stats-grid span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.stats-grid b {
+  display: block;
+  margin-top: 8px;
+  color: var(--navy);
+  font-family: Syne, Inter, sans-serif;
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+@media (max-width: 640px) {
+  .stats-grid { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 900px) {
   .site-header .wrap {

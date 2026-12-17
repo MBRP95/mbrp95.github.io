@@ -132,4 +132,92 @@
       }
     });
   }
+
+  var STATS_NS = "mbrp95.github.io";
+  var STATS_API = "https://abacus.jasoncameron.dev";
+  var OWNER_KEY = "mbrp-owner";
+  var VISIT_KEY = "mbrp-visit";
+
+  function isLiveHost() {
+    return location.hostname === "mbrp95.github.io";
+  }
+
+  function isOwner() {
+    try {
+      return localStorage.getItem(OWNER_KEY) === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function markOwner() {
+    try {
+      localStorage.setItem(OWNER_KEY, "1");
+    } catch (e) {}
+  }
+
+  function statsRequest(path) {
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () {
+      ctrl.abort();
+    }, 4000);
+    return fetch(STATS_API + path, { signal: ctrl.signal, mode: "cors" }).then(
+      function (res) {
+        clearTimeout(timer);
+        if (res.status === 404) return { value: 0 };
+        if (!res.ok) throw new Error("stats");
+        return res.json();
+      }
+    );
+  }
+
+  function readCount(key) {
+    return statsRequest("/get/" + STATS_NS + "/" + key).then(function (data) {
+      var n = data && data.value;
+      return typeof n === "number" ? n : 0;
+    });
+  }
+
+  function bumpCount(key) {
+    return statsRequest("/hit/" + STATS_NS + "/" + key).then(function (data) {
+      var n = data && data.value;
+      return typeof n === "number" ? n : 0;
+    });
+  }
+
+  function fillStats() {
+    var root = document.querySelector("[data-stats]");
+    if (!root) return;
+    markOwner();
+    var visitsEl = root.querySelector("[data-stat=visits]");
+    var cvEl = root.querySelector("[data-stat=cv]");
+    Promise.all([readCount("visits"), readCount("cv-downloads")])
+      .then(function (values) {
+        if (visitsEl) visitsEl.textContent = values[0].toLocaleString("it-IT");
+        if (cvEl) cvEl.textContent = values[1].toLocaleString("it-IT");
+      })
+      .catch(function () {
+        var err = document.querySelector("[data-stats-error]");
+        if (err) err.hidden = false;
+      });
+  }
+
+  fillStats();
+
+  if (isLiveHost() && !isOwner() && !document.querySelector("[data-stats]")) {
+    try {
+      if (!sessionStorage.getItem(VISIT_KEY)) {
+        sessionStorage.setItem(VISIT_KEY, "1");
+        bumpCount("visits").catch(function () {});
+      }
+    } catch (e) {}
+  }
+
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest(
+      'a[href*="/cv/Maria_Beatriz_Ragucci_Polato_"]'
+    );
+    if (!link || !isLiveHost() || isOwner()) return;
+    bumpCount("cv-downloads").catch(function () {});
+  });
 })();
